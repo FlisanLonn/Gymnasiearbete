@@ -12,3 +12,4 @@ C:\Users\Elev\Desktop\Gymnasiearbete\GymnasieArbete\GymnasieArbete\obj\Debug\Gym
 C:\Users\Elev\Desktop\Gymnasiearbete\GymnasieArbete\GymnasieArbete\obj\Debug\GymnasieArbete.Start.resources
 C:\Users\Elev\Desktop\Gymnasiearbete\GymnasieArbete\GymnasieArbete\obj\Debug\GymnasieArbete.FormLevel1.resources
 C:\Users\Elev\Desktop\Gymnasiearbete\GymnasieArbete\GymnasieArbete\obj\Debug\GymnasieArbete.FormLevel2.resources
+C:\Users\Elev\Desktop\Gymnasiearbete\GymnasieArbete\GymnasieArbete\obj\Debug\GymnasieArbete.FormLevel3.resources

@@ -58,6 +58,18 @@
     <Compile Include="FormLevel2.Designer.cs">
       <DependentUpon>FormLevel2.cs</DependentUpon>
     </Compile>
+    <Compile Include="FormLevel3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormLevel3.Designer.cs">
+      <DependentUpon>FormLevel3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormLevel4.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormLevel4.Designer.cs">
+      <DependentUpon>FormLevel4.cs</DependentUpon>
+    </Compile>
     <Compile Include="GameState.cs" />
     <Compile Include="Level1.cs" />
     <Compile Include="Levels.cs">
@@ -79,6 +91,12 @@
     </EmbeddedResource>
     <EmbeddedResource Include="FormLevel2.resx">
       <DependentUpon>FormLevel2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormLevel3.resx">
+      <DependentUpon>FormLevel3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormLevel4.resx">
+      <DependentUpon>FormLevel4.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Levels.resx">
       <DependentUpon>Levels.cs</DependentUpon>

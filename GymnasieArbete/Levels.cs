@@ -43,6 +43,19 @@ namespace GymnasieArbete
         {
 
         }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnTestLevel3_Click(object sender, EventArgs e)
+        {
+                   
+            FormLevel3 level3 = new FormLevel3();
+            level3.Show();
+        }
+    
     }
 
 
