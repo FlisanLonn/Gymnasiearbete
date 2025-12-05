@@ -2,10 +2,13 @@ C:\Users\Elev\Desktop\Gymnasiearbete\GymnasieArbete\GymnasieArbete\bin\Debug\Gym
 C:\Users\Elev\Desktop\Gymnasiearbete\GymnasieArbete\GymnasieArbete\bin\Debug\GymnasieArbete.exe
 C:\Users\Elev\Desktop\Gymnasiearbete\GymnasieArbete\GymnasieArbete\bin\Debug\GymnasieArbete.pdb
 C:\Users\Elev\Desktop\Gymnasiearbete\GymnasieArbete\GymnasieArbete\obj\Debug\GymnasieArbete.csproj.AssemblyReference.cache
-C:\Users\Elev\Desktop\Gymnasiearbete\GymnasieArbete\GymnasieArbete\obj\Debug\GymnasieArbete.Form1.resources
 C:\Users\Elev\Desktop\Gymnasiearbete\GymnasieArbete\GymnasieArbete\obj\Debug\GymnasieArbete.Properties.Resources.resources
 C:\Users\Elev\Desktop\Gymnasiearbete\GymnasieArbete\GymnasieArbete\obj\Debug\GymnasieArbete.csproj.GenerateResource.cache
 C:\Users\Elev\Desktop\Gymnasiearbete\GymnasieArbete\GymnasieArbete\obj\Debug\GymnasieArbete.csproj.CoreCompileInputs.cache
 C:\Users\Elev\Desktop\Gymnasiearbete\GymnasieArbete\GymnasieArbete\obj\Debug\GymnasieArbete.exe
 C:\Users\Elev\Desktop\Gymnasiearbete\GymnasieArbete\GymnasieArbete\obj\Debug\GymnasieArbete.pdb
 C:\Users\Elev\Desktop\Gymnasiearbete\GymnasieArbete\GymnasieArbete\obj\Debug\GymnasieArbete.exe.config
+C:\Users\Elev\Desktop\Gymnasiearbete\GymnasieArbete\GymnasieArbete\obj\Debug\GymnasieArbete.Levels.resources
+C:\Users\Elev\Desktop\Gymnasiearbete\GymnasieArbete\GymnasieArbete\obj\Debug\GymnasieArbete.Start.resources
+C:\Users\Elev\Desktop\Gymnasiearbete\GymnasieArbete\GymnasieArbete\obj\Debug\GymnasieArbete.FormLevel1.resources
+C:\Users\Elev\Desktop\Gymnasiearbete\GymnasieArbete\GymnasieArbete\obj\Debug\GymnasieArbete.FormLevel2.resources
