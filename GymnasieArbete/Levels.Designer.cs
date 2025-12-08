@@ -33,6 +33,10 @@
             this.btnLevel3 = new System.Windows.Forms.Button();
             this.btnLevel2 = new System.Windows.Forms.Button();
             this.btnTestLevel3 = new System.Windows.Forms.Button();
+            this.btnTestLevel4 = new System.Windows.Forms.Button();
+            this.btnLevel5 = new System.Windows.Forms.Button();
+            this.btnTestLevel5 = new System.Windows.Forms.Button();
+            this.btnTestLevel2 = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // btnLevel1
@@ -44,7 +48,7 @@
             this.btnLevel1.TabIndex = 0;
             this.btnLevel1.Text = "Level 1";
             this.btnLevel1.UseVisualStyleBackColor = true;
-            this.btnLevel1.Click += new System.EventHandler(this.btnlevel1_Click);
+            this.btnLevel1.Click += new System.EventHandler(this.btnLevel1_Click_1);
             // 
             // btnLevel4
             // 
@@ -55,6 +59,7 @@
             this.btnLevel4.TabIndex = 1;
             this.btnLevel4.Text = "Level 4";
             this.btnLevel4.UseVisualStyleBackColor = true;
+            this.btnLevel4.Click += new System.EventHandler(this.btnLevel4_Click);
             // 
             // btnLevel3
             // 
@@ -65,7 +70,7 @@
             this.btnLevel3.TabIndex = 2;
             this.btnLevel3.Text = "Level 3";
             this.btnLevel3.UseVisualStyleBackColor = true;
-            this.btnLevel3.Click += new System.EventHandler(this.button3_Click);
+            this.btnLevel3.Click += new System.EventHandler(this.btnLevel3_Click_1);
             // 
             // btnLevel2
             // 
@@ -88,12 +93,57 @@
             this.btnTestLevel3.UseVisualStyleBackColor = true;
             this.btnTestLevel3.Click += new System.EventHandler(this.btnTestLevel3_Click);
             // 
+            // btnTestLevel4
+            // 
+            this.btnTestLevel4.Location = new System.Drawing.Point(761, 64);
+            this.btnTestLevel4.Name = "btnTestLevel4";
+            this.btnTestLevel4.Size = new System.Drawing.Size(75, 23);
+            this.btnTestLevel4.TabIndex = 5;
+            this.btnTestLevel4.Text = "button1";
+            this.btnTestLevel4.UseVisualStyleBackColor = true;
+            this.btnTestLevel4.Click += new System.EventHandler(this.btnTestLevel4_Click_1);
+            // 
+            // btnLevel5
+            // 
+            this.btnLevel5.Font = new System.Drawing.Font("Microsoft Sans Serif", 36F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnLevel5.Location = new System.Drawing.Point(137, 52);
+            this.btnLevel5.Name = "btnLevel5";
+            this.btnLevel5.Size = new System.Drawing.Size(291, 106);
+            this.btnLevel5.TabIndex = 6;
+            this.btnLevel5.Text = "Level 5";
+            this.btnLevel5.UseVisualStyleBackColor = true;
+            this.btnLevel5.Click += new System.EventHandler(this.btnLevel5_Click);
+            // 
+            // btnTestLevel5
+            // 
+            this.btnTestLevel5.Location = new System.Drawing.Point(71, 31);
+            this.btnTestLevel5.Name = "btnTestLevel5";
+            this.btnTestLevel5.Size = new System.Drawing.Size(153, 27);
+            this.btnTestLevel5.TabIndex = 7;
+            this.btnTestLevel5.Text = "level 5 genväg";
+            this.btnTestLevel5.UseVisualStyleBackColor = true;
+            this.btnTestLevel5.Click += new System.EventHandler(this.btnTestLevel5_Click);
+            // 
+            // btnTestLevel2
+            // 
+            this.btnTestLevel2.Location = new System.Drawing.Point(835, 376);
+            this.btnTestLevel2.Name = "btnTestLevel2";
+            this.btnTestLevel2.Size = new System.Drawing.Size(75, 23);
+            this.btnTestLevel2.TabIndex = 8;
+            this.btnTestLevel2.Text = "lev 2 ";
+            this.btnTestLevel2.UseVisualStyleBackColor = true;
+            this.btnTestLevel2.Click += new System.EventHandler(this.btnTestLevel2_Click_1);
+            // 
             // Levels
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.ActiveCaption;
             this.ClientSize = new System.Drawing.Size(999, 697);
+            this.Controls.Add(this.btnTestLevel2);
+            this.Controls.Add(this.btnTestLevel5);
+            this.Controls.Add(this.btnLevel5);
+            this.Controls.Add(this.btnTestLevel4);
             this.Controls.Add(this.btnTestLevel3);
             this.Controls.Add(this.btnLevel2);
             this.Controls.Add(this.btnLevel3);
@@ -113,5 +163,9 @@
         private System.Windows.Forms.Button btnLevel3;
         private System.Windows.Forms.Button btnLevel2;
         private System.Windows.Forms.Button btnTestLevel3;
+        private System.Windows.Forms.Button btnTestLevel4;
+        private System.Windows.Forms.Button btnLevel5;
+        private System.Windows.Forms.Button btnTestLevel5;
+        private System.Windows.Forms.Button btnTestLevel2;
     }
 }

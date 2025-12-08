@@ -70,6 +70,12 @@
     <Compile Include="FormLevel4.Designer.cs">
       <DependentUpon>FormLevel4.cs</DependentUpon>
     </Compile>
+    <Compile Include="FormLevel5.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormLevel5.Designer.cs">
+      <DependentUpon>FormLevel5.cs</DependentUpon>
+    </Compile>
     <Compile Include="GameState.cs" />
     <Compile Include="Level1.cs" />
     <Compile Include="Levels.cs">
@@ -97,6 +103,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="FormLevel4.resx">
       <DependentUpon>FormLevel4.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormLevel5.resx">
+      <DependentUpon>FormLevel5.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Levels.resx">
       <DependentUpon>Levels.cs</DependentUpon>

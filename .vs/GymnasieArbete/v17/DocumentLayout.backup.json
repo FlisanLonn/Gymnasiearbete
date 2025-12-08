@@ -3,24 +3,48 @@
   "WorkspaceRootPath": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|c:\\users\\elev\\desktop\\gymnasiearbete\\gymnasiearbete\\gymnasiearbete\\formlevel3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|solutionrelative:gymnasiearbete\\formlevel3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|c:\\users\\elev\\desktop\\gymnasiearbete\\gymnasiearbete\\gymnasiearbete\\formlevel3.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|solutionrelative:gymnasiearbete\\formlevel3.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|c:\\users\\elev\\desktop\\gymnasiearbete\\gymnasiearbete\\gymnasiearbete\\formlevel3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|solutionrelative:gymnasiearbete\\formlevel3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\gymnasiearbete\\levels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|solutionrelative:gymnasiearbete\\levels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|c:\\users\\elev\\desktop\\gymnasiearbete\\gymnasiearbete\\gymnasiearbete\\levels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\gymnasiearbete\\levels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|solutionrelative:gymnasiearbete\\levels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\gymnasiearbete\\formlevel3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|solutionrelative:gymnasiearbete\\formlevel3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\gymnasiearbete\\levels.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|solutionrelative:gymnasiearbete\\levels.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|c:\\users\\elev\\desktop\\gymnasiearbete\\gymnasiearbete\\gymnasiearbete\\formlevel5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|solutionrelative:gymnasiearbete\\formlevel5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|c:\\users\\elev\\desktop\\gymnasiearbete\\gymnasiearbete\\gymnasiearbete\\formlevel5.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|solutionrelative:gymnasiearbete\\formlevel5.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\gymnasiearbete\\formlevel5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|solutionrelative:gymnasiearbete\\formlevel5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\gymnasiearbete\\formlevel4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|solutionrelative:gymnasiearbete\\formlevel4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\gymnasiearbete\\formlevel4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|solutionrelative:gymnasiearbete\\formlevel4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\gymnasiearbete\\formlevel2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|solutionrelative:gymnasiearbete\\formlevel2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\gymnasiearbete\\formlevel1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|solutionrelative:gymnasiearbete\\formlevel1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\gymnasiearbete\\gamestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -31,24 +55,20 @@
       "RelativeMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|solutionrelative:gymnasiearbete\\start.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\gymnasiearbete\\formlevel2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|solutionrelative:gymnasiearbete\\formlevel2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\gymnasiearbete\\formlevel3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|solutionrelative:gymnasiearbete\\formlevel3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\gymnasiearbete\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|solutionrelative:gymnasiearbete\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\gymnasiearbete\\formlevel1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|solutionrelative:gymnasiearbete\\formlevel1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\gymnasiearbete\\start.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|solutionrelative:gymnasiearbete\\start.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\gymnasiearbete\\formlevel2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|solutionrelative:gymnasiearbete\\formlevel2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\gymnasiearbete\\formlevel2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|solutionrelative:gymnasiearbete\\formlevel2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DF697E74-0C9F-48A2-99F6-2199DA5D0BDB}|GymnasieArbete\\GymnasieArbete.csproj|C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\gymnasiearbete\\formlevel1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
@@ -66,34 +86,20 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 12,
               "Title": "Start.cs",
               "DocumentMoniker": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\Start.cs",
               "RelativeDocumentMoniker": "GymnasieArbete\\Start.cs",
               "ToolTip": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\Start.cs",
               "RelativeToolTip": "GymnasieArbete\\Start.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAewBYAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-26T13:03:16.617Z",
-              "IsPinned": true,
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "FormLevel3.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel3.Designer.cs",
-              "RelativeDocumentMoniker": "GymnasieArbete\\FormLevel3.Designer.cs",
-              "ToolTip": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel3.Designer.cs*",
-              "RelativeToolTip": "GymnasieArbete\\FormLevel3.Designer.cs*",
-              "ViewState": "AgIAAFMAAAAAAAAAAAAWwF8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-05T12:50:20.732Z",
-              "EditorCaption": ""
+              "IsPinned": true
             },
             {
               "$type": "Bookmark",
@@ -101,70 +107,45 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
+              "Title": "FormLevel5.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel5.cs",
+              "RelativeDocumentMoniker": "GymnasieArbete\\FormLevel5.cs",
+              "ToolTip": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel5.cs [Design]",
+              "RelativeToolTip": "GymnasieArbete\\FormLevel5.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T12:38:22.41Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormLevel4.cs",
+              "DocumentMoniker": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel4.cs",
+              "RelativeDocumentMoniker": "GymnasieArbete\\FormLevel4.cs",
+              "ToolTip": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel4.cs",
+              "RelativeToolTip": "GymnasieArbete\\FormLevel4.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T13:00:00.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "FormLevel3.cs",
               "DocumentMoniker": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel3.cs",
               "RelativeDocumentMoniker": "GymnasieArbete\\FormLevel3.cs",
-              "ToolTip": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel3.cs*",
-              "RelativeToolTip": "GymnasieArbete\\FormLevel3.cs*",
-              "ViewState": "AgIAAEsAAAAAAAAAAAAYwKkAAAAAAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel3.cs",
+              "RelativeToolTip": "GymnasieArbete\\FormLevel3.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAowJ0AAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-05T12:27:16.754Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "FormLevel3.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel3.cs",
-              "RelativeDocumentMoniker": "GymnasieArbete\\FormLevel3.cs",
-              "ToolTip": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel3.cs [Design]*",
-              "RelativeToolTip": "GymnasieArbete\\FormLevel3.cs [Design]*",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-05T12:25:21.94Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "FormLevel2.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel2.cs",
-              "RelativeDocumentMoniker": "GymnasieArbete\\FormLevel2.cs",
-              "ToolTip": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel2.cs [Design]",
-              "RelativeToolTip": "GymnasieArbete\\FormLevel2.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T13:49:42.395Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "GameState.cs",
-              "DocumentMoniker": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\GameState.cs",
-              "RelativeDocumentMoniker": "GymnasieArbete\\GameState.cs",
-              "ToolTip": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\GameState.cs",
-              "RelativeToolTip": "GymnasieArbete\\GameState.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T13:45:54.19Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Levels.cs",
-              "DocumentMoniker": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\Levels.cs",
-              "RelativeDocumentMoniker": "GymnasieArbete\\Levels.cs",
-              "ToolTip": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\Levels.cs",
-              "RelativeToolTip": "GymnasieArbete\\Levels.cs",
-              "ViewState": "AgIAACUAAAAAAAAAAAAhwDkAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T13:05:57.588Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
               "Title": "Levels.cs [Design]",
               "DocumentMoniker": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\Levels.cs",
               "RelativeDocumentMoniker": "GymnasieArbete\\Levels.cs",
@@ -176,45 +157,141 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "FormLevel2.cs",
-              "DocumentMoniker": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel2.cs",
-              "RelativeDocumentMoniker": "GymnasieArbete\\FormLevel2.cs",
-              "ToolTip": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel2.cs",
-              "RelativeToolTip": "GymnasieArbete\\FormLevel2.cs",
-              "ViewState": "AgIAAIQAAAAAAAAAAAAAAJsAAAAFAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "Levels.cs",
+              "DocumentMoniker": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\Levels.cs",
+              "RelativeDocumentMoniker": "GymnasieArbete\\Levels.cs",
+              "ToolTip": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\Levels.cs",
+              "RelativeToolTip": "GymnasieArbete\\Levels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T13:49:47.785Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "FormLevel1.cs",
-              "DocumentMoniker": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel1.cs",
-              "RelativeDocumentMoniker": "GymnasieArbete\\FormLevel1.cs",
-              "ToolTip": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel1.cs",
-              "RelativeToolTip": "GymnasieArbete\\FormLevel1.cs",
-              "ViewState": "AgIAABYAAAAAAAAAAAAQwGsAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T13:43:57.708Z",
+              "WhenOpened": "2025-11-26T13:05:57.588Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
+              "Title": "FormLevel2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel2.cs",
+              "RelativeDocumentMoniker": "GymnasieArbete\\FormLevel2.cs",
+              "ToolTip": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel2.cs [Design]",
+              "RelativeToolTip": "GymnasieArbete\\FormLevel2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:49:42.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormLevel1.cs",
+              "DocumentMoniker": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel1.cs",
+              "RelativeDocumentMoniker": "GymnasieArbete\\FormLevel1.cs",
+              "ToolTip": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel1.cs",
+              "RelativeToolTip": "GymnasieArbete\\FormLevel1.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAkwGMAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:43:57.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Levels.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\Levels.Designer.cs",
+              "RelativeDocumentMoniker": "GymnasieArbete\\Levels.Designer.cs",
+              "ToolTip": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\Levels.Designer.cs",
+              "RelativeToolTip": "GymnasieArbete\\Levels.Designer.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAswF0AAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T12:09:23.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormLevel5.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel5.Designer.cs",
+              "RelativeDocumentMoniker": "GymnasieArbete\\FormLevel5.Designer.cs",
+              "ToolTip": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel5.Designer.cs",
+              "RelativeToolTip": "GymnasieArbete\\FormLevel5.Designer.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAswGYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T12:50:09.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormLevel4.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel4.cs",
+              "RelativeDocumentMoniker": "GymnasieArbete\\FormLevel4.cs",
+              "ToolTip": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel4.cs [Design]",
+              "RelativeToolTip": "GymnasieArbete\\FormLevel4.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T12:56:36.331Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormLevel5.cs",
+              "DocumentMoniker": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel5.cs",
+              "RelativeDocumentMoniker": "GymnasieArbete\\FormLevel5.cs",
+              "ToolTip": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel5.cs",
+              "RelativeToolTip": "GymnasieArbete\\FormLevel5.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwB4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T12:38:33.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GameState.cs",
+              "DocumentMoniker": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\GameState.cs",
+              "RelativeDocumentMoniker": "GymnasieArbete\\GameState.cs",
+              "ToolTip": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\GameState.cs",
+              "RelativeToolTip": "GymnasieArbete\\GameState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:45:54.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FormLevel2.cs",
+              "DocumentMoniker": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel2.cs",
+              "RelativeDocumentMoniker": "GymnasieArbete\\FormLevel2.cs",
+              "ToolTip": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel2.cs",
+              "RelativeToolTip": "GymnasieArbete\\FormLevel2.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAgwIsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:49:47.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FormLevel3.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel3.cs",
+              "RelativeDocumentMoniker": "GymnasieArbete\\FormLevel3.cs",
+              "ToolTip": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel3.cs [Design]",
+              "RelativeToolTip": "GymnasieArbete\\FormLevel3.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T12:25:21.94Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
               "Title": "Start.cs [Design]",
               "DocumentMoniker": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\Start.cs",
               "RelativeDocumentMoniker": "GymnasieArbete\\Start.cs",
               "ToolTip": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\Start.cs [Design]",
               "RelativeToolTip": "GymnasieArbete\\Start.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T13:02:08.947Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2025-11-26T13:02:08.947Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 15,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\Program.cs",
               "RelativeDocumentMoniker": "GymnasieArbete\\Program.cs",
@@ -222,24 +299,22 @@
               "RelativeToolTip": "GymnasieArbete\\Program.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAQwBIAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T13:07:54.847Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-26T13:07:54.847Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 17,
               "Title": "FormLevel1.cs [Design]",
               "DocumentMoniker": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel1.cs",
               "RelativeDocumentMoniker": "GymnasieArbete\\FormLevel1.cs",
               "ToolTip": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\FormLevel1.cs [Design]",
               "RelativeToolTip": "GymnasieArbete\\FormLevel1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T13:41:19.851Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2025-11-26T13:41:19.851Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 18,
               "Title": "Level1.cs",
               "DocumentMoniker": "C:\\Users\\Elev\\Desktop\\Gymnasiearbete\\GymnasieArbete\\GymnasieArbete\\Level1.cs",
               "RelativeDocumentMoniker": "GymnasieArbete\\Level1.cs",
@@ -247,8 +322,7 @@
               "RelativeToolTip": "GymnasieArbete\\Level1.cs",
               "ViewState": "AgIAADAAAAAAAAAAAAAgwD8AAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T13:32:37.518Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-26T13:32:37.518Z"
             }
           ]
         }
