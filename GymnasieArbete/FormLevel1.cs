@@ -52,19 +52,24 @@ namespace GymnasieArbete
 
         private void VisaNyFråga()
         {
+            // Om inga frågor kvar
             if (frågor.Count == 0)
             {
                 if (!ärFelRunda && felaktigaFrågor.Count > 0)
                 {
+                    // Starta felrundan
                     MessageBox.Show("Nu får du svara på frågorna som blev fel!");
                     frågor = new List<int>(felaktigaFrågor);
                     felaktigaFrågor.Clear();
                     ärFelRunda = true;
+                    VisaNyFråga(); // visa första frågan direkt
+                    return;
                 }
                 else
                 {
+                    // Alla frågor, inklusive felrundan, är klara
+                    GameState.Level1Klar = true;
                     MessageBox.Show("Alla frågor rätt! Du kan gå vidare till nästa nivå!");
-                    GameState.Level1Klar = true; // Markera Level1 som klar
 
                     Levels levels = new Levels();
                     levels.Show();
@@ -73,20 +78,17 @@ namespace GymnasieArbete
                 }
             }
 
-            if (frågor.Count > 0)
-            {
-                aktuellFråga = frågor[0];
-                lblFråga.Text = frågaText[aktuellFråga];
-                tbxSvar.Clear();
-            }
+            // Visa nästa fråga
+            aktuellFråga = frågor[0];
+            lblFråga.Text = frågaText[aktuellFråga];
+            tbxSvar.Clear();
         }
 
         private void FormLevel1_KeyDown(object sender, KeyEventArgs e)
         {
-            if (frågor.Count == 0)
-                return;
+            if (frågor.Count == 0) return;
 
-            // Ignorera om det bara är en modifierartangent
+            // Ignorera rena modifierartangenter
             if (e.KeyCode == Keys.ControlKey || e.KeyCode == Keys.ShiftKey || e.KeyCode == Keys.Menu)
                 return;
 
@@ -107,11 +109,12 @@ namespace GymnasieArbete
         {
             if (frågor.Count == 0) return;
 
-            string användarSvar = tbxSvar.Text.ToLower();
+            string användarSvar = tbxSvar.Text.ToLower().Trim();
 
             if (användarSvar == svar[aktuellFråga])
             {
                 MessageBox.Show("Rätt!");
+                GameState.Score += 5;
             }
             else
             {
@@ -120,6 +123,9 @@ namespace GymnasieArbete
                     felaktigaFrågor.Add(aktuellFråga);
             }
 
+            lblScore.Text = "Poäng: " + GameState.Score;
+
+            // Ta bort aktuell fråga och visa nästa
             frågor.RemoveAt(0);
             VisaNyFråga();
         }

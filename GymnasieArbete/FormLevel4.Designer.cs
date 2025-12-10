@@ -34,6 +34,7 @@
             this.btnFörslag5 = new System.Windows.Forms.Button();
             this.btnFörslag4 = new System.Windows.Forms.Button();
             this.lblFråga = new System.Windows.Forms.Label();
+            this.btnNästa = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // btnFörslag1
@@ -43,7 +44,6 @@
             this.btnFörslag1.Size = new System.Drawing.Size(197, 67);
             this.btnFörslag1.TabIndex = 0;
             this.btnFörslag1.UseVisualStyleBackColor = true;
-
             // 
             // btnFörslag2
             // 
@@ -60,6 +60,7 @@
             this.btnFörslag3.Size = new System.Drawing.Size(197, 67);
             this.btnFörslag3.TabIndex = 2;
             this.btnFörslag3.UseVisualStyleBackColor = true;
+
             // 
             // btnFörslag5
             // 
@@ -88,12 +89,24 @@
             this.lblFråga.Text = "Vilket kommando skriver man i terminalen för att lista alla filer och mappar i de" +
     "n aktuella katalogen?";
             // 
+            // btnNästa
+            // 
+            this.btnNästa.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnNästa.Location = new System.Drawing.Point(985, 390);
+            this.btnNästa.Name = "btnNästa";
+            this.btnNästa.Size = new System.Drawing.Size(204, 89);
+            this.btnNästa.TabIndex = 6;
+            this.btnNästa.Text = "Nästa";
+            this.btnNästa.UseVisualStyleBackColor = true;
+            this.btnNästa.Click += new System.EventHandler(this.btnNästa_Click);
+            // 
             // FormLevel4
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.ActiveCaption;
             this.ClientSize = new System.Drawing.Size(1354, 541);
+            this.Controls.Add(this.btnNästa);
             this.Controls.Add(this.lblFråga);
             this.Controls.Add(this.btnFörslag4);
             this.Controls.Add(this.btnFörslag5);
@@ -115,5 +128,6 @@
         private System.Windows.Forms.Button btnFörslag5;
         private System.Windows.Forms.Button btnFörslag4;
         private System.Windows.Forms.Label lblFråga;
+        private System.Windows.Forms.Button btnNästa;
     }
 }

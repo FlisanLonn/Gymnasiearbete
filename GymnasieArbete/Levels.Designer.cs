@@ -53,7 +53,7 @@
             // btnLevel4
             // 
             this.btnLevel4.Font = new System.Drawing.Font("Microsoft Sans Serif", 36F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnLevel4.Location = new System.Drawing.Point(535, 93);
+            this.btnLevel4.Location = new System.Drawing.Point(563, 93);
             this.btnLevel4.Name = "btnLevel4";
             this.btnLevel4.Size = new System.Drawing.Size(298, 98);
             this.btnLevel4.TabIndex = 1;
@@ -64,7 +64,7 @@
             // btnLevel3
             // 
             this.btnLevel3.Font = new System.Drawing.Font("Microsoft Sans Serif", 36F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnLevel3.Location = new System.Drawing.Point(152, 241);
+            this.btnLevel3.Location = new System.Drawing.Point(216, 288);
             this.btnLevel3.Name = "btnLevel3";
             this.btnLevel3.Size = new System.Drawing.Size(276, 98);
             this.btnLevel3.TabIndex = 2;
@@ -85,7 +85,7 @@
             // 
             // btnTestLevel3
             // 
-            this.btnTestLevel3.Location = new System.Drawing.Point(161, 206);
+            this.btnTestLevel3.Location = new System.Drawing.Point(184, 259);
             this.btnTestLevel3.Name = "btnTestLevel3";
             this.btnTestLevel3.Size = new System.Drawing.Size(75, 23);
             this.btnTestLevel3.TabIndex = 4;
@@ -106,7 +106,7 @@
             // btnLevel5
             // 
             this.btnLevel5.Font = new System.Drawing.Font("Microsoft Sans Serif", 36F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnLevel5.Location = new System.Drawing.Point(137, 52);
+            this.btnLevel5.Location = new System.Drawing.Point(135, 64);
             this.btnLevel5.Name = "btnLevel5";
             this.btnLevel5.Size = new System.Drawing.Size(291, 106);
             this.btnLevel5.TabIndex = 6;

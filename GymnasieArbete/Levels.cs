@@ -1,10 +1,13 @@
 ﻿using System;
+using System.Drawing;
+using System.Drawing.Drawing2D;
 using System.Windows.Forms;
 
 namespace GymnasieArbete
 {
     public partial class Levels : Form
     {
+
         public Levels()
         {
             InitializeComponent();

@@ -14,16 +14,16 @@ namespace GymnasieArbete
         private int aktuellFråga;
         private bool ärFelRunda = false;
 
-        // Chord-system för t.ex. Ctrl+K, C
         private bool chordMode = false;
         private string firstChord = "";
 
         public FormLevel2()
         {
             InitializeComponent();
+            tbxSvar.TextAlign = HorizontalAlignment.Center;
 
             this.KeyPreview = true;
-            this.KeyDown += FormLevel1_KeyDown;
+            this.KeyDown += FormLevel2_KeyDown;
 
             frågor = new List<int> { 0, 1, 2, 3, 4, 5 };
             felaktigaFrågor = new List<int>();
@@ -49,22 +49,25 @@ namespace GymnasieArbete
             VisaNyFråga();
         }
 
-
         private void VisaNyFråga()
         {
             if (frågor.Count == 0)
             {
                 if (!ärFelRunda && felaktigaFrågor.Count > 0)
                 {
+                    // Starta felrundan
                     MessageBox.Show("Nu får du svara på frågorna som blev fel!");
                     frågor = new List<int>(felaktigaFrågor);
                     felaktigaFrågor.Clear();
                     ärFelRunda = true;
+                    VisaNyFråga(); // visa första frågan direkt
+                    return;
                 }
                 else
                 {
-                    MessageBox.Show("Alla frågor rätt! Du kan gå vidare!");
-                    GameState.Level1Klar = true;
+                    // Alla frågor, inklusive felrundan, är klara
+                    GameState.Level2Klar = true;
+                    MessageBox.Show("Alla frågor rätt! Du kan gå vidare till nästa nivå!");
 
                     Levels levels = new Levels();
                     levels.Show();
@@ -81,13 +84,11 @@ namespace GymnasieArbete
             firstChord = "";
         }
 
-
-        private void FormLevel1_KeyDown(object sender, KeyEventArgs e)
+        private void FormLevel2_KeyDown(object sender, KeyEventArgs e)
         {
-            if (frågor.Count == 0)
-                return;
+            if (frågor.Count == 0) return;
 
-            // 1. Fånga chord-start: Ctrl + K
+            // Chord start: Ctrl+K
             if (e.Control && e.KeyCode == Keys.K)
             {
                 chordMode = true;
@@ -96,7 +97,7 @@ namespace GymnasieArbete
                 return;
             }
 
-            // 2. Fånga chord-slut (t.ex. C eller U)
+            // Chord slut
             if (chordMode)
             {
                 string second = e.KeyCode.ToString().ToLower();
@@ -109,7 +110,7 @@ namespace GymnasieArbete
             if (e.KeyCode == Keys.ControlKey || e.KeyCode == Keys.ShiftKey || e.KeyCode == Keys.Menu)
                 return;
 
-            // 3. Vanliga tangentkombinationer
+            // Vanliga kombinationer
             string kombination = "";
             if (e.Control) kombination += "ctrl+";
             if (e.Alt) kombination += "alt+";
@@ -119,18 +120,22 @@ namespace GymnasieArbete
             tbxSvar.Text = kombination;
         }
 
-        // === Fånga TAB-tangenten ===
+        // Fånga TAB-tangent
         protected override bool ProcessCmdKey(ref Message msg, Keys keyData)
         {
             if (keyData == Keys.Tab)
             {
                 tbxSvar.Text = "tab";
-                return true; // Stoppa att Tab hoppar mellan kontroller
+                return true;
             }
 
             return base.ProcessCmdKey(ref msg, keyData);
         }
 
+        private void btnNästa_Click(object sender, EventArgs e)
+        {
+            
+        }
 
         private void btnNästa_Click_1(object sender, EventArgs e)
         {
@@ -141,15 +146,18 @@ namespace GymnasieArbete
             if (användarSvar == svar[aktuellFråga])
             {
                 MessageBox.Show("Rätt!");
+                GameState.Score += 5;
             }
             else
             {
                 MessageBox.Show("Fel! Rätt svar är: " + svar[aktuellFråga]);
-
                 if (!felaktigaFrågor.Contains(aktuellFråga))
                     felaktigaFrågor.Add(aktuellFråga);
             }
 
+            lblScore.Text = "Poäng: " + GameState.Score;
+
+            // Ta bort aktuell fråga och visa nästa
             frågor.RemoveAt(0);
             VisaNyFråga();
         }

@@ -13,6 +13,10 @@ namespace GymnasieArbete
         public static bool Level2Klar = false;
         public static bool Level3Klar = false;
         public static bool Level4Klar = false;
+        public static bool Level5Klar = false;
+
+        // Poängsystem
+        public static int Score = 0;
     }
 }
 

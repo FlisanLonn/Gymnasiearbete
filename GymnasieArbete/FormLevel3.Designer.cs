@@ -30,10 +30,10 @@
         {
             this.btnNästa = new System.Windows.Forms.Button();
             this.btnTips = new System.Windows.Forms.Button();
-            this.label4 = new System.Windows.Forms.Label();
             this.lblFråga = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
             this.tbxSvar = new System.Windows.Forms.TextBox();
+            this.lblScore = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
             // btnNästa
@@ -56,15 +56,6 @@
             this.btnTips.Text = "Tips";
             this.btnTips.UseVisualStyleBackColor = true;
             // 
-            // label4
-            // 
-            this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(793, 40);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(53, 16);
-            this.label4.TabIndex = 24;
-            this.label4.Text = "Poäng: ";
-            // 
             // lblFråga
             // 
             this.lblFråga.AutoSize = true;
@@ -75,6 +66,7 @@
             this.lblFråga.TabIndex = 23;
             this.lblFråga.Text = "Vilken tangent trycker du på i en webbläsare för att öppna utvecklarverktygen (De" +
     "veloper Tools)?";
+
             // 
             // label1
             // 
@@ -93,7 +85,14 @@
             this.tbxSvar.Name = "tbxSvar";
             this.tbxSvar.Size = new System.Drawing.Size(426, 30);
             this.tbxSvar.TabIndex = 21;
-
+            // 
+            // lblScore
+            // 
+            this.lblScore.AutoSize = true;
+            this.lblScore.Location = new System.Drawing.Point(31, 26);
+            this.lblScore.Name = "lblScore";
+            this.lblScore.Size = new System.Drawing.Size(0, 16);
+            this.lblScore.TabIndex = 27;
             // 
             // FormLevel3
             // 
@@ -101,9 +100,9 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.ActiveCaption;
             this.ClientSize = new System.Drawing.Size(1343, 490);
+            this.Controls.Add(this.lblScore);
             this.Controls.Add(this.btnNästa);
             this.Controls.Add(this.btnTips);
-            this.Controls.Add(this.label4);
             this.Controls.Add(this.lblFråga);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.tbxSvar);
@@ -118,9 +117,9 @@
 
         private System.Windows.Forms.Button btnNästa;
         private System.Windows.Forms.Button btnTips;
-        private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label lblFråga;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.TextBox tbxSvar;
+        private System.Windows.Forms.Label lblScore;
     }
 }

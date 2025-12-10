@@ -21,9 +21,8 @@ namespace GymnasieArbete
             InitializeComponent();
 
             this.KeyPreview = true;
-            this.KeyDown += FormLevel1_KeyDown;
+            this.KeyDown += FormLevel3_KeyDown;
 
-            // Frågor
             frågor = new List<int> { 0, 1, 2, 3, 4, 5, 6 };
             felaktigaFrågor = new List<int>();
             svar = new Dictionary<int, string>();
@@ -56,16 +55,20 @@ namespace GymnasieArbete
             {
                 if (!ärFelRunda && felaktigaFrågor.Count > 0)
                 {
+                    // Starta felrundan
                     MessageBox.Show("Nu får du svara på frågorna som blev fel!");
                     frågor = new List<int>(felaktigaFrågor);
                     felaktigaFrågor.Clear();
                     ärFelRunda = true;
+                    VisaNyFråga(); // visa första frågan direkt
+                    return;
                 }
                 else
                 {
+                    // Alla frågor, inklusive felrundan, är klara
+                    GameState.Level3Klar = true;
                     MessageBox.Show("Alla frågor rätt! Du kan gå vidare!");
 
-                    // Öppna Levels-formen direkt
                     Levels levels = new Levels();
                     levels.Show();
                     this.Hide();
@@ -81,7 +84,7 @@ namespace GymnasieArbete
             firstChord = "";
         }
 
-        private void FormLevel1_KeyDown(object sender, KeyEventArgs e)
+        private void FormLevel3_KeyDown(object sender, KeyEventArgs e)
         {
             if (frågor.Count == 0) return;
 
@@ -134,9 +137,8 @@ namespace GymnasieArbete
 
             string användarSvar = tbxSvar.Text.ToLower().Trim();
 
-            // Skapa lista med godkända svar för frågor med dubbelsvar
-            List<string> godkändaSvar = null;
-
+            // Lista med godkända svar för frågor med flera alternativ
+            List<string> godkändaSvar;
             switch (aktuellFråga)
             {
                 case 1: // Uppdatera webbsida
@@ -153,13 +155,14 @@ namespace GymnasieArbete
                     break;
             }
 
-            // Kontrollera svar
             if (godkändaSvar.Contains(användarSvar))
             {
                 MessageBox.Show("Rätt!");
+                GameState.Score += 5;
             }
             else
             {
+                // Visa rätt svar
                 if (aktuellFråga == 1)
                     MessageBox.Show("Fel! Rätt svar är: F5 eller Ctrl+R");
                 else if (aktuellFråga == 3)
@@ -171,8 +174,12 @@ namespace GymnasieArbete
                     felaktigaFrågor.Add(aktuellFråga);
             }
 
+            lblScore.Text = "Poäng: " + GameState.Score;
+
             frågor.RemoveAt(0);
             VisaNyFråga();
+
+
         }
     }
 }
