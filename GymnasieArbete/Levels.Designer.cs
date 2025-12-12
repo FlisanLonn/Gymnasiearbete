@@ -42,9 +42,9 @@
             // btnLevel1
             // 
             this.btnLevel1.Font = new System.Drawing.Font("Microsoft Sans Serif", 36F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnLevel1.Location = new System.Drawing.Point(161, 509);
+            this.btnLevel1.Location = new System.Drawing.Point(105, 812);
             this.btnLevel1.Name = "btnLevel1";
-            this.btnLevel1.Size = new System.Drawing.Size(254, 89);
+            this.btnLevel1.Size = new System.Drawing.Size(375, 134);
             this.btnLevel1.TabIndex = 0;
             this.btnLevel1.Text = "Level 1";
             this.btnLevel1.UseVisualStyleBackColor = true;
@@ -53,9 +53,9 @@
             // btnLevel4
             // 
             this.btnLevel4.Font = new System.Drawing.Font("Microsoft Sans Serif", 36F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnLevel4.Location = new System.Drawing.Point(563, 93);
+            this.btnLevel4.Location = new System.Drawing.Point(1218, 371);
             this.btnLevel4.Name = "btnLevel4";
-            this.btnLevel4.Size = new System.Drawing.Size(298, 98);
+            this.btnLevel4.Size = new System.Drawing.Size(375, 134);
             this.btnLevel4.TabIndex = 1;
             this.btnLevel4.Text = "Level 4";
             this.btnLevel4.UseVisualStyleBackColor = true;
@@ -64,9 +64,9 @@
             // btnLevel3
             // 
             this.btnLevel3.Font = new System.Drawing.Font("Microsoft Sans Serif", 36F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnLevel3.Location = new System.Drawing.Point(216, 288);
+            this.btnLevel3.Location = new System.Drawing.Point(846, 511);
             this.btnLevel3.Name = "btnLevel3";
-            this.btnLevel3.Size = new System.Drawing.Size(276, 98);
+            this.btnLevel3.Size = new System.Drawing.Size(375, 134);
             this.btnLevel3.TabIndex = 2;
             this.btnLevel3.Text = "Level 3";
             this.btnLevel3.UseVisualStyleBackColor = true;
@@ -75,9 +75,9 @@
             // btnLevel2
             // 
             this.btnLevel2.Font = new System.Drawing.Font("Microsoft Sans Serif", 36F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnLevel2.Location = new System.Drawing.Point(611, 412);
+            this.btnLevel2.Location = new System.Drawing.Point(477, 651);
             this.btnLevel2.Name = "btnLevel2";
-            this.btnLevel2.Size = new System.Drawing.Size(281, 98);
+            this.btnLevel2.Size = new System.Drawing.Size(375, 145);
             this.btnLevel2.TabIndex = 3;
             this.btnLevel2.Text = "Level 2";
             this.btnLevel2.UseVisualStyleBackColor = true;
@@ -85,7 +85,7 @@
             // 
             // btnTestLevel3
             // 
-            this.btnTestLevel3.Location = new System.Drawing.Point(184, 259);
+            this.btnTestLevel3.Location = new System.Drawing.Point(993, 482);
             this.btnTestLevel3.Name = "btnTestLevel3";
             this.btnTestLevel3.Size = new System.Drawing.Size(75, 23);
             this.btnTestLevel3.TabIndex = 4;
@@ -95,7 +95,7 @@
             // 
             // btnTestLevel4
             // 
-            this.btnTestLevel4.Location = new System.Drawing.Point(761, 64);
+            this.btnTestLevel4.Location = new System.Drawing.Point(1384, 328);
             this.btnTestLevel4.Name = "btnTestLevel4";
             this.btnTestLevel4.Size = new System.Drawing.Size(75, 23);
             this.btnTestLevel4.TabIndex = 5;
@@ -106,9 +106,9 @@
             // btnLevel5
             // 
             this.btnLevel5.Font = new System.Drawing.Font("Microsoft Sans Serif", 36F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnLevel5.Location = new System.Drawing.Point(135, 64);
+            this.btnLevel5.Location = new System.Drawing.Point(1588, 231);
             this.btnLevel5.Name = "btnLevel5";
-            this.btnLevel5.Size = new System.Drawing.Size(291, 106);
+            this.btnLevel5.Size = new System.Drawing.Size(375, 134);
             this.btnLevel5.TabIndex = 6;
             this.btnLevel5.Text = "Level 5";
             this.btnLevel5.UseVisualStyleBackColor = true;
@@ -116,7 +116,7 @@
             // 
             // btnTestLevel5
             // 
-            this.btnTestLevel5.Location = new System.Drawing.Point(71, 31);
+            this.btnTestLevel5.Location = new System.Drawing.Point(1677, 198);
             this.btnTestLevel5.Name = "btnTestLevel5";
             this.btnTestLevel5.Size = new System.Drawing.Size(153, 27);
             this.btnTestLevel5.TabIndex = 7;
@@ -126,7 +126,7 @@
             // 
             // btnTestLevel2
             // 
-            this.btnTestLevel2.Location = new System.Drawing.Point(835, 376);
+            this.btnTestLevel2.Location = new System.Drawing.Point(535, 622);
             this.btnTestLevel2.Name = "btnTestLevel2";
             this.btnTestLevel2.Size = new System.Drawing.Size(75, 23);
             this.btnTestLevel2.TabIndex = 8;
@@ -139,7 +139,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.ActiveCaption;
-            this.ClientSize = new System.Drawing.Size(999, 697);
+            this.ClientSize = new System.Drawing.Size(1862, 882);
             this.Controls.Add(this.btnTestLevel2);
             this.Controls.Add(this.btnTestLevel5);
             this.Controls.Add(this.btnLevel5);

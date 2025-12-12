@@ -23,6 +23,11 @@ namespace GymnasieArbete
             InitData();
             KnytKnappar();
 
+            this.FormBorderStyle = FormBorderStyle.None;
+            this.WindowState = FormWindowState.Maximized;
+            this.TopMost = true;
+            this.KeyPreview = true;
+
             // Skapa label för poäng
             lblScore = new Label();
             lblScore.Location = new Point(10, 10);
@@ -183,6 +188,27 @@ namespace GymnasieArbete
             aktuellFrågaIndex++;
             VisaFråga();
         }
-    
+        //private void CenterControls()
+        //{
+        //    foreach (Control c in this.Controls)
+        //    {
+        //        c.Left = (this.ClientSize.Width - c.Width) / 2;
+        //    }
+        //}
+
+        private void btnL5_2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnL5_5_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

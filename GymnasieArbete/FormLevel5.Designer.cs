@@ -100,57 +100,60 @@
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(292, 144);
+            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 22.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Location = new System.Drawing.Point(454, 182);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(648, 32);
+            this.label1.Size = new System.Drawing.Size(858, 42);
             this.label1.TabIndex = 12;
             this.label1.Text = "Hur tar du reda på vilken Windows-version du har?";
+            this.label1.Click += new System.EventHandler(this.label1_Click);
             // 
             // btnL5_4
             // 
-            this.btnL5_4.Location = new System.Drawing.Point(380, 322);
+            this.btnL5_4.Location = new System.Drawing.Point(409, 534);
             this.btnL5_4.Name = "btnL5_4";
-            this.btnL5_4.Size = new System.Drawing.Size(197, 67);
+            this.btnL5_4.Size = new System.Drawing.Size(320, 123);
             this.btnL5_4.TabIndex = 11;
             this.btnL5_4.UseVisualStyleBackColor = true;
             // 
             // btnL5_5
             // 
-            this.btnL5_5.Location = new System.Drawing.Point(638, 322);
+            this.btnL5_5.Location = new System.Drawing.Point(647, 302);
             this.btnL5_5.Name = "btnL5_5";
-            this.btnL5_5.Size = new System.Drawing.Size(197, 67);
+            this.btnL5_5.Size = new System.Drawing.Size(320, 123);
             this.btnL5_5.TabIndex = 10;
             this.btnL5_5.UseVisualStyleBackColor = true;
+            this.btnL5_5.Click += new System.EventHandler(this.btnL5_5_Click);
             // 
             // btnL5_3
             // 
-            this.btnL5_3.Location = new System.Drawing.Point(736, 225);
+            this.btnL5_3.Location = new System.Drawing.Point(1125, 302);
             this.btnL5_3.Name = "btnL5_3";
-            this.btnL5_3.Size = new System.Drawing.Size(197, 67);
+            this.btnL5_3.Size = new System.Drawing.Size(320, 123);
             this.btnL5_3.TabIndex = 9;
             this.btnL5_3.UseVisualStyleBackColor = true;
             // 
             // btnL5_2
             // 
-            this.btnL5_2.Location = new System.Drawing.Point(512, 225);
+            this.btnL5_2.Location = new System.Drawing.Point(162, 302);
             this.btnL5_2.Name = "btnL5_2";
-            this.btnL5_2.Size = new System.Drawing.Size(197, 67);
+            this.btnL5_2.Size = new System.Drawing.Size(320, 123);
             this.btnL5_2.TabIndex = 8;
             this.btnL5_2.UseVisualStyleBackColor = true;
+            this.btnL5_2.Click += new System.EventHandler(this.btnL5_2_Click);
             // 
             // btnL5_1
             // 
-            this.btnL5_1.Location = new System.Drawing.Point(273, 225);
+            this.btnL5_1.Location = new System.Drawing.Point(950, 534);
             this.btnL5_1.Name = "btnL5_1";
-            this.btnL5_1.Size = new System.Drawing.Size(197, 67);
+            this.btnL5_1.Size = new System.Drawing.Size(320, 125);
             this.btnL5_1.TabIndex = 7;
             this.btnL5_1.UseVisualStyleBackColor = true;
             // 
             // btnNästa_
             // 
             this.btnNästa_.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnNästa_.Location = new System.Drawing.Point(822, 451);
+            this.btnNästa_.Location = new System.Drawing.Point(1368, 689);
             this.btnNästa_.Name = "btnNästa_";
             this.btnNästa_.Size = new System.Drawing.Size(118, 59);
             this.btnNästa_.TabIndex = 15;
@@ -161,7 +164,7 @@
             // FormLevel5
             // 
             this.BackColor = System.Drawing.SystemColors.ActiveCaption;
-            this.ClientSize = new System.Drawing.Size(1341, 657);
+            this.ClientSize = new System.Drawing.Size(1864, 760);
             this.Controls.Add(this.btnNästa_);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.btnL5_4);

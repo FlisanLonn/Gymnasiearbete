@@ -20,9 +20,15 @@ namespace GymnasieArbete
         public FormLevel2()
         {
             InitializeComponent();
+
+            this.FormBorderStyle = FormBorderStyle.None;
+            this.WindowState = FormWindowState.Maximized;
+            this.TopMost = true;
+            this.KeyPreview = true;
+
+
             tbxSvar.TextAlign = HorizontalAlignment.Center;
 
-            this.KeyPreview = true;
             this.KeyDown += FormLevel2_KeyDown;
 
             frågor = new List<int> { 0, 1, 2, 3, 4, 5 };
@@ -86,6 +92,12 @@ namespace GymnasieArbete
 
         private void FormLevel2_KeyDown(object sender, KeyEventArgs e)
         {
+            // Tillåt Alt+F4 och Ctrl+F4 att stänga form
+            if ((e.Alt && e.KeyCode == Keys.F4) || (e.Control && e.KeyCode == Keys.F4))
+            {
+                return; // låt Windows hantera det
+            }
+
             if (frågor.Count == 0) return;
 
             // Chord start: Ctrl+K
@@ -132,11 +144,6 @@ namespace GymnasieArbete
             return base.ProcessCmdKey(ref msg, keyData);
         }
 
-        private void btnNästa_Click(object sender, EventArgs e)
-        {
-            
-        }
-
         private void btnNästa_Click_1(object sender, EventArgs e)
         {
             if (frågor.Count == 0) return;
@@ -160,6 +167,18 @@ namespace GymnasieArbete
             // Ta bort aktuell fråga och visa nästa
             frågor.RemoveAt(0);
             VisaNyFråga();
+        }
+
+
+
+        private void tbxSvar_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblFråga_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

@@ -12,6 +12,11 @@ namespace GymnasieArbete
         {
             InitializeComponent();
             this.Load += Levels_Load;
+
+            this.FormBorderStyle = FormBorderStyle.None;
+            this.WindowState = FormWindowState.Maximized;
+            this.TopMost = true;
+            this.KeyPreview = true;
         }
 
         private void Levels_Load(object sender, EventArgs e)
@@ -102,6 +107,7 @@ namespace GymnasieArbete
             FormLevel5 level5 = new FormLevel5();
             level5.Show();
         }
+
 
 
     }

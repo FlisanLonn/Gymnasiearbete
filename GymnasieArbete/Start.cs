@@ -16,6 +16,16 @@ namespace GymnasieArbete
         public Start()
         {
             InitializeComponent();
+
+            this.FormBorderStyle = FormBorderStyle.None;
+            this.WindowState = FormWindowState.Maximized;
+            this.TopMost = true;
+            this.KeyPreview = true;
+
+            // CENTRERING
+            this.Load += (s, e) => CenterControls();
+            this.Resize += (s, e) => CenterControls();
+
         }
 
         private void btnStart_Click(object sender, EventArgs e)
@@ -25,6 +35,14 @@ namespace GymnasieArbete
 
             // Göm startsidan, men stäng inte programmet
             this.Hide();
+        }
+
+        private void CenterControls()
+        {
+            foreach (Control c in this.Controls)
+            {
+                c.Left = (this.ClientSize.Width - c.Width) / 2;
+            }
         }
     }
 }

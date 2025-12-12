@@ -20,7 +20,13 @@ namespace GymnasieArbete
         {
             InitializeComponent();
 
+            this.FormBorderStyle = FormBorderStyle.None;
+            this.WindowState = FormWindowState.Maximized;
+            this.TopMost = true;
             this.KeyPreview = true;
+
+
+
             this.KeyDown += FormLevel3_KeyDown;
 
             frågor = new List<int> { 0, 1, 2, 3, 4, 5, 6 };
@@ -39,12 +45,16 @@ namespace GymnasieArbete
 
             // Frågetexter
             frågaText[0] = "Vilken tangent trycker du på i en webbläsare för att öppna utvecklarverktygen?";
-            frågaText[1] = "Vilken tangent eller tangentkombination kan du använda för att uppdatera en webbsida?";
-            frågaText[2] = "Vilken tangentkombination använder du för att ändra zoom (förstora/förminska) i webbläsaren?";
+            frågaText[1] = "Vilken tangent eller tangentkombination kan du använda för att " +
+                            "\r uppdatera en webbsida?";
+            frågaText[2] = "Vilken tangentkombination använder du för att " +
+                            "\r ändra zoom (förstora/förminska) i webbläsaren?";
             frågaText[3] = "Vilken tangentkombination kan du använda för att ta en skärmdump?";
             frågaText[4] = "Vilken tangent trycker du på för att öppna startmenyn (Windows)?";
-            frågaText[5] = "Vilken tangentkombination använder du för att skapa en ny fil eller ett nytt fönster i Visual Studio?";
-            frågaText[6] = "Vilken tangentkombination använder du för att kommentera flera rader kod i Visual Studio?";
+            frågaText[5] = "Vilken tangentkombination använder du för att skapa" +
+                            "\r en ny fil eller ett nytt fönster i Visual Studio?";
+            frågaText[6] = "Vilken tangentkombination använder du för att " +
+                            "\r kommentera flera rader kod i Visual Studio?";
 
             VisaNyFråga();
         }
@@ -55,17 +65,15 @@ namespace GymnasieArbete
             {
                 if (!ärFelRunda && felaktigaFrågor.Count > 0)
                 {
-                    // Starta felrundan
                     MessageBox.Show("Nu får du svara på frågorna som blev fel!");
                     frågor = new List<int>(felaktigaFrågor);
                     felaktigaFrågor.Clear();
                     ärFelRunda = true;
-                    VisaNyFråga(); // visa första frågan direkt
+                    VisaNyFråga();
                     return;
                 }
                 else
                 {
-                    // Alla frågor, inklusive felrundan, är klara
                     GameState.Level3Klar = true;
                     MessageBox.Show("Alla frågor rätt! Du kan gå vidare!");
 
@@ -86,6 +94,12 @@ namespace GymnasieArbete
 
         private void FormLevel3_KeyDown(object sender, KeyEventArgs e)
         {
+            // Tillåt Alt+F4 och Ctrl+F4 att stänga form
+            if ((e.Alt && e.KeyCode == Keys.F4) || (e.Control && e.KeyCode == Keys.F4))
+            {
+                return; // låt Windows hantera
+            }
+
             if (frågor.Count == 0) return;
 
             // Chord start: Ctrl+K
@@ -136,9 +150,8 @@ namespace GymnasieArbete
             if (frågor.Count == 0) return;
 
             string användarSvar = tbxSvar.Text.ToLower().Trim();
-
-            // Lista med godkända svar för frågor med flera alternativ
             List<string> godkändaSvar;
+
             switch (aktuellFråga)
             {
                 case 1: // Uppdatera webbsida
@@ -162,7 +175,6 @@ namespace GymnasieArbete
             }
             else
             {
-                // Visa rätt svar
                 if (aktuellFråga == 1)
                     MessageBox.Show("Fel! Rätt svar är: F5 eller Ctrl+R");
                 else if (aktuellFråga == 3)
@@ -178,8 +190,12 @@ namespace GymnasieArbete
 
             frågor.RemoveAt(0);
             VisaNyFråga();
-
-
         }
+
+
+
+        private void lblFråga_Click(object sender, EventArgs e) { }
+
+        private void tbxSvar_TextChanged(object sender, EventArgs e) { }
     }
 }

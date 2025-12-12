@@ -21,7 +21,15 @@ namespace GymnasieArbete
         { 
             InitializeComponent(); 
             InitData(); 
-            KnytKnappar(); 
+            KnytKnappar();
+
+            this.FormBorderStyle = FormBorderStyle.None;
+            this.WindowState = FormWindowState.Maximized;
+            this.TopMost = true;
+            this.KeyPreview = true;
+
+
+
 
             // Skapa label för poäng 
             lblScore = new Label(); 
@@ -30,7 +38,8 @@ namespace GymnasieArbete
             this.Controls.Add(lblScore); 
             UppdateraScore(); 
             VisaFråga(); 
-        } 
+        }
+
 
         private void InitData() 
         { 
@@ -171,6 +180,27 @@ namespace GymnasieArbete
             lblScore.Text = "Poäng: " + GameState.Score; 
         }
 
+        //private void CenterControls()
+        //{
+        //    foreach (Control c in this.Controls)
+        //    {
+        //        c.Left = (this.ClientSize.Width - c.Width) / 2;
+        //    }
+        //}
 
+        private void btnFörslag4_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnFörslag5_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnFörslag1_Click(object sender, EventArgs e)
+        {
+
+        }
     } 
 }

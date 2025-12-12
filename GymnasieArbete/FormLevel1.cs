@@ -17,6 +17,12 @@ namespace GymnasieArbete
         {
             InitializeComponent();
 
+            this.FormBorderStyle = FormBorderStyle.None;
+            this.WindowState = FormWindowState.Maximized;
+            this.TopMost = true;
+            this.KeyPreview = true;
+
+
             // Gör att form kan fånga alla tangenter
             this.KeyPreview = true;
             this.KeyDown += FormLevel1_KeyDown;
@@ -41,11 +47,14 @@ namespace GymnasieArbete
             frågaText[0] = "Hur kopierar jag in något med hjälp av shortcuts?";
             frågaText[1] = "Hur klistrar jag in något med hjälp av shortcuts?";
             frågaText[2] = "Hur klipper jag ut något med hjälp av shortcuts?";
-            frågaText[3] = "Hur öppnar man en sökruta för att hitta ett specifikt ord eller en fras i ett dokument eller på en webbsida?";
+            frågaText[3] = "Hur öppnar man en sökruta för att hitta ett " +
+                            "\r specifikt ord eller en fras i ett dokument eller på en webbsida?";
             frågaText[4] = "Vad trycker jag på om jag vill ångra mitt föregående steg?";
             frågaText[5] = "Hur gör man för att skapa en ny fil, fönster eller nytt dokument?";
-            frågaText[6] = "Hur markerar man allt innehåll i det aktuella dokumentet, fönstret eller mappen?";
-            frågaText[7] = "Hur markerar man text eller celler, tecken för tecken, rad för rad eller ord för ord?";
+            frågaText[6] = "Hur markerar man allt innehåll i det aktuella dokumentet, " +
+                            "\r fönstret eller mappen?";
+            frågaText[7] = "Hur markerar man text eller celler, tecken för tecken, " +
+                            "\r rad för rad eller ord för ord?";
 
             VisaNyFråga();
         }
@@ -86,6 +95,12 @@ namespace GymnasieArbete
 
         private void FormLevel1_KeyDown(object sender, KeyEventArgs e)
         {
+            // Tillåt Alt+F4 att stänga form
+            if (e.Alt && e.KeyCode == Keys.F4)
+            {
+                return; // låt Windows hantera stängning
+            }
+
             if (frågor.Count == 0) return;
 
             // Ignorera rena modifierartangenter
@@ -102,7 +117,7 @@ namespace GymnasieArbete
             // Visa tangentkombinationen i textrutan
             tbxSvar.Text = kombination;
 
-            e.Handled = true;
+            e.Handled = true; // endast egna kombinationer
         }
 
         private void btnNästa_Click(object sender, EventArgs e)
@@ -128,6 +143,18 @@ namespace GymnasieArbete
             // Ta bort aktuell fråga och visa nästa
             frågor.RemoveAt(0);
             VisaNyFråga();
+        }
+
+
+
+        private void tbxSvar_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblFråga_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
