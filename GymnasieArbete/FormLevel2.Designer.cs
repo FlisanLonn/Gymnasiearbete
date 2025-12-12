@@ -50,7 +50,7 @@
             // 
             this.lblFråga.AutoSize = true;
             this.lblFråga.Font = new System.Drawing.Font("Microsoft Sans Serif", 22.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblFråga.Location = new System.Drawing.Point(720, 331);
+            this.lblFråga.Location = new System.Drawing.Point(673, 310);
             this.lblFråga.Name = "lblFråga";
             this.lblFråga.Size = new System.Drawing.Size(671, 42);
             this.lblFråga.TabIndex = 17;
@@ -66,6 +66,7 @@
             this.label1.Size = new System.Drawing.Size(131, 36);
             this.label1.TabIndex = 16;
             this.label1.Text = "Ditt svar:";
+            this.label1.Click += new System.EventHandler(this.label1_Click);
             // 
             // tbxSvar
             // 
@@ -80,7 +81,7 @@
             // 
             this.lblScore.AutoSize = true;
             this.lblScore.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblScore.Location = new System.Drawing.Point(1273, 41);
+            this.lblScore.Location = new System.Drawing.Point(24, 35);
             this.lblScore.Name = "lblScore";
             this.lblScore.Size = new System.Drawing.Size(118, 36);
             this.lblScore.TabIndex = 21;
@@ -99,6 +100,7 @@
             this.Controls.Add(this.tbxSvar);
             this.Name = "FormLevel2";
             this.Text = "FormLevel2";
+            this.Load += new System.EventHandler(this.FormLevel2_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 

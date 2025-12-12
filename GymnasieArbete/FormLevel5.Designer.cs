@@ -35,6 +35,7 @@
             this.btnL5_2 = new System.Windows.Forms.Button();
             this.btnL5_1 = new System.Windows.Forms.Button();
             this.btnNästa_ = new System.Windows.Forms.Button();
+            this.lblScore5 = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
             // lblFråga
@@ -106,10 +107,10 @@
             this.label1.Size = new System.Drawing.Size(858, 42);
             this.label1.TabIndex = 12;
             this.label1.Text = "Hur tar du reda på vilken Windows-version du har?";
-            this.label1.Click += new System.EventHandler(this.label1_Click);
             // 
             // btnL5_4
             // 
+            this.btnL5_4.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnL5_4.Location = new System.Drawing.Point(409, 534);
             this.btnL5_4.Name = "btnL5_4";
             this.btnL5_4.Size = new System.Drawing.Size(320, 123);
@@ -118,6 +119,7 @@
             // 
             // btnL5_5
             // 
+            this.btnL5_5.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnL5_5.Location = new System.Drawing.Point(647, 302);
             this.btnL5_5.Name = "btnL5_5";
             this.btnL5_5.Size = new System.Drawing.Size(320, 123);
@@ -127,6 +129,7 @@
             // 
             // btnL5_3
             // 
+            this.btnL5_3.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnL5_3.Location = new System.Drawing.Point(1125, 302);
             this.btnL5_3.Name = "btnL5_3";
             this.btnL5_3.Size = new System.Drawing.Size(320, 123);
@@ -135,6 +138,7 @@
             // 
             // btnL5_2
             // 
+            this.btnL5_2.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnL5_2.Location = new System.Drawing.Point(162, 302);
             this.btnL5_2.Name = "btnL5_2";
             this.btnL5_2.Size = new System.Drawing.Size(320, 123);
@@ -144,6 +148,7 @@
             // 
             // btnL5_1
             // 
+            this.btnL5_1.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnL5_1.Location = new System.Drawing.Point(950, 534);
             this.btnL5_1.Name = "btnL5_1";
             this.btnL5_1.Size = new System.Drawing.Size(320, 125);
@@ -161,10 +166,21 @@
             this.btnNästa_.UseVisualStyleBackColor = true;
             this.btnNästa_.Click += new System.EventHandler(this.btnNästa__Click);
             // 
+            // lblScore5
+            // 
+            this.lblScore5.AutoSize = true;
+            this.lblScore5.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblScore5.Location = new System.Drawing.Point(39, 13);
+            this.lblScore5.Name = "lblScore5";
+            this.lblScore5.Size = new System.Drawing.Size(118, 36);
+            this.lblScore5.TabIndex = 16;
+            this.lblScore5.Text = "Poäng: ";
+            // 
             // FormLevel5
             // 
             this.BackColor = System.Drawing.SystemColors.ActiveCaption;
             this.ClientSize = new System.Drawing.Size(1864, 760);
+            this.Controls.Add(this.lblScore5);
             this.Controls.Add(this.btnNästa_);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.btnL5_4);
@@ -194,5 +210,6 @@
         private System.Windows.Forms.Button btnL5_2;
         private System.Windows.Forms.Button btnL5_1;
         private System.Windows.Forms.Button btnNästa_;
+        private System.Windows.Forms.Label lblScore5;
     }
 }

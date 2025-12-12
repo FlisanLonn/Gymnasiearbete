@@ -25,9 +25,7 @@ namespace GymnasieArbete
             this.WindowState = FormWindowState.Maximized;
             this.TopMost = true;
             this.KeyPreview = true;
-
-
-            tbxSvar.TextAlign = HorizontalAlignment.Center;
+            this.KeyPreview = true;
 
             this.KeyDown += FormLevel2_KeyDown;
 
@@ -153,7 +151,12 @@ namespace GymnasieArbete
             if (användarSvar == svar[aktuellFråga])
             {
                 MessageBox.Show("Rätt!");
-                GameState.Score += 5;
+
+                // Lägg till poäng **bara om det inte är felrunda**
+                if (!ärFelRunda)
+                {
+                    GameState.Score += 5;
+                }
             }
             else
             {
@@ -177,6 +180,16 @@ namespace GymnasieArbete
         }
 
         private void lblFråga_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void FormLevel2_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label1_Click(object sender, EventArgs e)
         {
 
         }

@@ -25,38 +25,36 @@ namespace GymnasieArbete
             this.TopMost = true;
             this.KeyPreview = true;
 
-
-
             this.KeyDown += FormLevel3_KeyDown;
 
-            frågor = new List<int> { 0, 1, 2, 3, 4, 5, 6 };
+            frågor = new List<int> { 0, 1, 2, 3, 4, 5 };
             felaktigaFrågor = new List<int>();
             svar = new Dictionary<int, string>();
             frågaText = new Dictionary<int, string>();
 
-            // Svar (utan mellanslag, lowercase)
+            // Rätt svar
             svar[0] = "f12";
             svar[1] = "f5";                // F5 eller Ctrl+R hanteras separat
-            svar[2] = "ctrl++";            // Zoom in / out
-            svar[3] = "windows+shift+s";   // Alternativ PrtSc hanteras separat
-            svar[4] = "windows";
-            svar[5] = "ctrl+alt+x";
-            svar[6] = "ctrl+k+c";
+            svar[2] = "ctrl+add";          // Zoom in / out
+            svar[3] = "home";
+            svar[4] = "ctrl+alt+x";
+            svar[5] = "ctrl+k+c";
 
             // Frågetexter
-            frågaText[0] = "Vilken tangent trycker du på i en webbläsare för att öppna utvecklarverktygen?";
+            frågaText[0] = "Vilken tangent trycker du på i en webbläsare för att " +
+                           "\röppna utvecklarverktygen?";
             frågaText[1] = "Vilken tangent eller tangentkombination kan du använda för att " +
-                            "\r uppdatera en webbsida?";
-            frågaText[2] = "Vilken tangentkombination använder du för att " +
-                            "\r ändra zoom (förstora/förminska) i webbläsaren?";
-            frågaText[3] = "Vilken tangentkombination kan du använda för att ta en skärmdump?";
-            frågaText[4] = "Vilken tangent trycker du på för att öppna startmenyn (Windows)?";
-            frågaText[5] = "Vilken tangentkombination använder du för att skapa" +
-                            "\r en ny fil eller ett nytt fönster i Visual Studio?";
-            frågaText[6] = "Vilken tangentkombination använder du för att " +
-                            "\r kommentera flera rader kod i Visual Studio?";
+                            "\ruppdatera en webbsida?";
+            frågaText[2] = "Vilken tangentkombination använder du för att ändra zoom " +
+                            "\r(förstora/förminska) i webbläsaren?";
+            frågaText[3] = "Vilken tangent trycker man på för att flytta markören till början av en rad?";
+            frågaText[4] = "Vilken tangentkombination använder du för att " +
+                           "\rskapa en ny fil eller ett nytt fönster i Visual Studio?";
+            frågaText[5] = "Vilken tangentkombination använder du för att " +
+                           "\rkommentera flera rader kod i Visual Studio?";
 
             VisaNyFråga();
+            UppdateraScore();
         }
 
         private void VisaNyFråga()
@@ -94,15 +92,14 @@ namespace GymnasieArbete
 
         private void FormLevel3_KeyDown(object sender, KeyEventArgs e)
         {
-            // Tillåt Alt+F4 och Ctrl+F4 att stänga form
-            if ((e.Alt && e.KeyCode == Keys.F4) || (e.Control && e.KeyCode == Keys.F4))
+            if (e.Alt && e.KeyCode == Keys.F4)
             {
-                return; // låt Windows hantera
+                e.Handled = false;
+                return;
             }
 
             if (frågor.Count == 0) return;
 
-            // Chord start: Ctrl+K
             if (e.Control && e.KeyCode == Keys.K)
             {
                 chordMode = true;
@@ -111,7 +108,6 @@ namespace GymnasieArbete
                 return;
             }
 
-            // Chord slut
             if (chordMode)
             {
                 string second = e.KeyCode.ToString().ToLower();
@@ -120,11 +116,9 @@ namespace GymnasieArbete
                 return;
             }
 
-            // Ignorera rena modifierartangenter
             if (e.KeyCode == Keys.ControlKey || e.KeyCode == Keys.ShiftKey || e.KeyCode == Keys.Menu)
                 return;
 
-            // Vanliga kombinationer
             string kombination = "";
             if (e.Control) kombination += "ctrl+";
             if (e.Alt) kombination += "alt+";
@@ -134,7 +128,6 @@ namespace GymnasieArbete
             tbxSvar.Text = kombination;
         }
 
-        // Fånga TAB-tangent
         protected override bool ProcessCmdKey(ref Message msg, Keys keyData)
         {
             if (keyData == Keys.Tab)
@@ -142,6 +135,7 @@ namespace GymnasieArbete
                 tbxSvar.Text = "tab";
                 return true;
             }
+
             return base.ProcessCmdKey(ref msg, keyData);
         }
 
@@ -158,10 +152,7 @@ namespace GymnasieArbete
                     godkändaSvar = new List<string> { "f5", "ctrl+r" };
                     break;
                 case 2: // Zoom in / zoom out
-                    godkändaSvar = new List<string> { "ctrl++", "ctrl+-" };
-                    break;
-                case 3: // Skärmdump
-                    godkändaSvar = new List<string> { "windows+shift+s", "prtsc" };
+                    godkändaSvar = new List<string> { "ctrl+add", "ctrl+subtract" };
                     break;
                 default:
                     godkändaSvar = new List<string> { svar[aktuellFråga] };
@@ -171,14 +162,19 @@ namespace GymnasieArbete
             if (godkändaSvar.Contains(användarSvar))
             {
                 MessageBox.Show("Rätt!");
-                GameState.Score += 5;
+
+                // Lägg bara till poäng om det inte är felrunda
+                if (!ärFelRunda)
+                {
+                    GameState.Score += 5;
+                }
             }
             else
             {
                 if (aktuellFråga == 1)
                     MessageBox.Show("Fel! Rätt svar är: F5 eller Ctrl+R");
-                else if (aktuellFråga == 3)
-                    MessageBox.Show("Fel! Rätt svar är: Windows+Shift+S eller PrtSc");
+                else if (aktuellFråga == 2)
+                    MessageBox.Show("Fel! Rätt svar är: Ctrl+Add eller Ctrl+Subtract");
                 else
                     MessageBox.Show("Fel! Rätt svar är: " + svar[aktuellFråga]);
 
@@ -186,16 +182,22 @@ namespace GymnasieArbete
                     felaktigaFrågor.Add(aktuellFråga);
             }
 
-            lblScore.Text = "Poäng: " + GameState.Score;
-
+            UppdateraScore();
             frågor.RemoveAt(0);
             VisaNyFråga();
         }
 
-
+        private void UppdateraScore()
+        {
+            lblScore3.Text = "Poäng: " + GameState.Score; // ✅ Uppdaterad label
+        }
 
         private void lblFråga_Click(object sender, EventArgs e) { }
-
         private void tbxSvar_TextChanged(object sender, EventArgs e) { }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

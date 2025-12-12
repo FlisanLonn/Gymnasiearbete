@@ -33,6 +33,7 @@
             this.label1 = new System.Windows.Forms.Label();
             this.tbxSvar = new System.Windows.Forms.TextBox();
             this.lblScore = new System.Windows.Forms.Label();
+            this.lblScore3 = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
             // btnNästa
@@ -50,13 +51,12 @@
             // 
             this.lblFråga.AutoSize = true;
             this.lblFråga.Font = new System.Drawing.Font("Microsoft Sans Serif", 22.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblFråga.Location = new System.Drawing.Point(441, 378);
+            this.lblFråga.Location = new System.Drawing.Point(658, 337);
             this.lblFråga.Name = "lblFråga";
             this.lblFråga.Size = new System.Drawing.Size(1623, 42);
             this.lblFråga.TabIndex = 23;
             this.lblFråga.Text = "Vilken tangent trycker du på i en webbläsare för att öppna utvecklarverktygen (De" +
     "veloper Tools)?";
-            this.lblFråga.Click += new System.EventHandler(this.lblFråga_Click);
             // 
             // label1
             // 
@@ -67,6 +67,7 @@
             this.label1.Size = new System.Drawing.Size(131, 36);
             this.label1.TabIndex = 22;
             this.label1.Text = "Ditt svar:";
+            this.label1.Click += new System.EventHandler(this.label1_Click);
             // 
             // tbxSvar
             // 
@@ -75,7 +76,6 @@
             this.tbxSvar.Name = "tbxSvar";
             this.tbxSvar.Size = new System.Drawing.Size(474, 41);
             this.tbxSvar.TabIndex = 21;
-            this.tbxSvar.TextChanged += new System.EventHandler(this.tbxSvar_TextChanged);
             // 
             // lblScore
             // 
@@ -85,12 +85,23 @@
             this.lblScore.Size = new System.Drawing.Size(0, 16);
             this.lblScore.TabIndex = 27;
             // 
+            // lblScore3
+            // 
+            this.lblScore3.AutoSize = true;
+            this.lblScore3.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblScore3.Location = new System.Drawing.Point(28, 26);
+            this.lblScore3.Name = "lblScore3";
+            this.lblScore3.Size = new System.Drawing.Size(118, 36);
+            this.lblScore3.TabIndex = 28;
+            this.lblScore3.Text = "Poäng: ";
+            // 
             // FormLevel3
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.ActiveCaption;
             this.ClientSize = new System.Drawing.Size(1871, 815);
+            this.Controls.Add(this.lblScore3);
             this.Controls.Add(this.lblScore);
             this.Controls.Add(this.btnNästa);
             this.Controls.Add(this.lblFråga);
@@ -110,5 +121,6 @@
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.TextBox tbxSvar;
         private System.Windows.Forms.Label lblScore;
+        private System.Windows.Forms.Label lblScore3;
     }
 }

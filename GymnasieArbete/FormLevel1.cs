@@ -129,7 +129,12 @@ namespace GymnasieArbete
             if (användarSvar == svar[aktuellFråga])
             {
                 MessageBox.Show("Rätt!");
-                GameState.Score += 5;
+
+                // Lägg till poäng **bara om det inte är felrunda**
+                if (!ärFelRunda)
+                {
+                    GameState.Score += 5;
+                }
             }
             else
             {

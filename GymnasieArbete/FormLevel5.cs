@@ -17,6 +17,12 @@ namespace GymnasieArbete
         private Button valtKnapp = null; // den knapp som användaren valt
         private bool ärFelRunda = false;
 
+        // Konfetti
+        private Timer konfettiTimer;
+        private Random rand = new Random();
+        private List<Label> konfettiBitar = new List<Label>();
+
+
         public FormLevel5()
         {
             InitializeComponent();
@@ -28,13 +34,8 @@ namespace GymnasieArbete
             this.TopMost = true;
             this.KeyPreview = true;
 
-            // Skapa label för poäng
-            lblScore = new Label();
-            lblScore.Location = new Point(10, 10);
-            lblScore.AutoSize = true;
-            this.Controls.Add(lblScore);
-            UppdateraScore();
 
+            UppdateraScore();
             VisaFråga();
         }
 
@@ -45,7 +46,7 @@ namespace GymnasieArbete
             alternativ = new List<List<string>>();
             felaktigaFrågor = new List<int>();
 
-            // Exempel på frågor
+            // Frågor exempel
             frågor.Add("Hur tar du reda på vilken Windows-version du har?");
             rättSvar.Add("windows+r, skriv “winver” + enter");
             alternativ.Add(new List<string> { "windows+r, skriv “winver” + enter", "ctrl+r", "touch + filnamn", "REN gammalfilnamn nyfilnamn", "windows knappen + r, cmd enter" });
@@ -54,15 +55,15 @@ namespace GymnasieArbete
             rättSvar.Add("inställningar + lagring + rekommendationer för rensning + tryck på papperskorgen och sedan tryck på rensa knappen");
             alternativ.Add(new List<string> { "inställningar + lagring + rekommendationer för rensning + tryck på papperskorgen och sedan tryck på rensa knappen", "windows+r, skriv “winver” + enter", "ctrl+r", "REN gammalfilnamn nyfilnamn", "touch + filnamn" });
 
-            frågor.Add("Hur uppdaterar man en sida?");
-            rättSvar.Add("ctrl+r");
-            alternativ.Add(new List<string> { "ctrl+r", "windows+r, skriv “winver” + enter", "touch + filnamn", "REN gammalfilnamn nyfilnamn", "windows knappen + r, cmd enter" });
+            frågor.Add("Vilken tangentkombination kan du använda för att ta en skärmdump?");
+            rättSvar.Add("prtsc");
+            alternativ.Add(new List<string> { "prtsc", "windows+r, skriv “winver” + enter", "touch + filnamn", "REN gammalfilnamn nyfilnamn", "windows knappen + r, cmd enter" });
 
             frågor.Add("Hur öppnar man CMD snabbt via Windows-knappen?");
             rättSvar.Add("windows knappen + r, cmd enter");
             alternativ.Add(new List<string> { "windows knappen + r, cmd enter", "ctrl+r", "touch + filnamn", "REN gammalfilnamn nyfilnamn", "windows+r, skriv “winver” + enter" });
 
-            frågor.Add("Hur byter man namn på en fil?");
+            frågor.Add("Hur byter man namn på en fil i kommandotolken?");
             rättSvar.Add("REN gammalfilnamn nyfilnamn");
             alternativ.Add(new List<string> { "REN gammalfilnamn nyfilnamn", "windows+r, skriv “winver” + enter", "ctrl+r", "touch + filnamn", "windows knappen + r, cmd enter" });
 
@@ -79,7 +80,7 @@ namespace GymnasieArbete
             btnL5_4.Click += SvarKnapp_Click;
             btnL5_5.Click += SvarKnapp_Click;
 
-            btnNästa.Click += btnNästa_Click;
+            btnNästa.Click += btnNästa__Click;
         }
 
         private void VisaFråga()
@@ -116,16 +117,18 @@ namespace GymnasieArbete
                 {
                     // Alla frågor klara
                     GameState.Level5Klar = true;
-                    MessageBox.Show("Alla frågor klara! Din slutliga poäng: " + GameState.Score);
 
-                    Levels levels = new Levels();
-                    levels.Show();
-                    this.Hide();
+                    // Starta konfettianimation och stäng app efter 10 sekunder
+                    StartKonfetti();
+
+                    // Visa meddelande med slutpoäng
+                    MessageBox.Show("Grattis! Du har klarat alla frågor!\nDin slutliga poäng: " + GameState.Score);
+
                     return;
                 }
             }
 
-            // Visa aktuell fråga
+            // Visa fråga och återställ knappfärg
             lblFråga.Text = frågor[aktuellFrågaIndex];
             btnL5_1.Text = alternativ[aktuellFrågaIndex][0];
             btnL5_2.Text = alternativ[aktuellFrågaIndex][1];
@@ -152,18 +155,6 @@ namespace GymnasieArbete
             knapp.BackColor = Color.LightBlue;
             valtKnapp = knapp;
         }
-
-        private void btnNästa_Click(object sender, EventArgs e)
-        {
-        }
-            
-
-        private void UppdateraScore()
-        {
-            if (lblScore != null)
-                lblScore.Text = "Poäng: " + GameState.Score;
-        }
-
         private void btnNästa__Click(object sender, EventArgs e)
         {
             if (string.IsNullOrEmpty(valtSvar))
@@ -175,7 +166,10 @@ namespace GymnasieArbete
             if (valtSvar.ToLower() == rättSvar[aktuellFrågaIndex].ToLower())
             {
                 MessageBox.Show("Rätt!");
-                GameState.Score += 5;
+                if (!ärFelRunda) // ← poäng ges bara om det inte är felrundan
+                {
+                    GameState.Score += 5;
+                }
             }
             else
             {
@@ -188,25 +182,66 @@ namespace GymnasieArbete
             aktuellFrågaIndex++;
             VisaFråga();
         }
-        //private void CenterControls()
-        //{
-        //    foreach (Control c in this.Controls)
-        //    {
-        //        c.Left = (this.ClientSize.Width - c.Width) / 2;
-        //    }
-        //}
 
-        private void btnL5_2_Click(object sender, EventArgs e)
+
+
+        private void UppdateraScore()
         {
-
+            if (lblScore5 != null)
+                lblScore5.Text = "Poäng: " + GameState.Score;
         }
 
-        private void label1_Click(object sender, EventArgs e)
+        // ---------------- Konfetti ----------------
+        private void StartKonfetti()
         {
+            // Skapa konfetti
+            for (int i = 0; i < 100; i++)
+            {
+                Label konfetti = new Label();
+                konfetti.BackColor = Color.FromArgb(rand.Next(256), rand.Next(256), rand.Next(256));
+                konfetti.Size = new Size(5, 5);
+                konfetti.Location = new Point(rand.Next(this.ClientSize.Width), rand.Next(-100, 0));
+                this.Controls.Add(konfetti);
+                konfettiBitar.Add(konfetti);
+            }
 
+            konfettiTimer = new Timer();
+            konfettiTimer.Interval = 50;
+            konfettiTimer.Tick += KonfettiTimer_Tick;
+            konfettiTimer.Start();
+
+            // Stäng app efter 10 sekunder
+            Timer stängTimer = new Timer();
+            stängTimer.Interval = 10000;
+            stängTimer.Tick += (s, e) =>
+            {
+                konfettiTimer.Stop();
+                Application.Exit();
+            };
+            stängTimer.Start();
+        }
+
+        private void KonfettiTimer_Tick(object sender, EventArgs e)
+        {
+            foreach (var konfetti in konfettiBitar)
+            {
+                konfetti.Top += 5;
+                konfetti.Left += rand.Next(-2, 3);
+
+                if (konfetti.Top > this.ClientSize.Height)
+                {
+                    konfetti.Top = rand.Next(-50, 0);
+                    konfetti.Left = rand.Next(this.ClientSize.Width);
+                }
+            }
         }
 
         private void btnL5_5_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnL5_2_Click(object sender, EventArgs e)
         {
 
         }
