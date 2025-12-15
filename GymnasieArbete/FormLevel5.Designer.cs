@@ -178,7 +178,7 @@
             // 
             // FormLevel5
             // 
-            this.BackColor = System.Drawing.SystemColors.ActiveCaption;
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(214)))), ((int)(((byte)(68)))));
             this.ClientSize = new System.Drawing.Size(1864, 760);
             this.Controls.Add(this.lblScore5);
             this.Controls.Add(this.btnNästa_);

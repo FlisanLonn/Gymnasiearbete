@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Levels));
             this.btnLevel1 = new System.Windows.Forms.Button();
             this.btnLevel4 = new System.Windows.Forms.Button();
             this.btnLevel3 = new System.Windows.Forms.Button();
@@ -41,51 +42,59 @@
             // 
             // btnLevel1
             // 
-            this.btnLevel1.Font = new System.Drawing.Font("Microsoft Sans Serif", 36F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnLevel1.Location = new System.Drawing.Point(105, 812);
+            this.btnLevel1.BackColor = System.Drawing.Color.BurlyWood;
+            this.btnLevel1.Font = new System.Drawing.Font("Microsoft Sans Serif", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnLevel1.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.btnLevel1.Location = new System.Drawing.Point(127, 314);
             this.btnLevel1.Name = "btnLevel1";
-            this.btnLevel1.Size = new System.Drawing.Size(375, 134);
+            this.btnLevel1.Size = new System.Drawing.Size(194, 100);
             this.btnLevel1.TabIndex = 0;
             this.btnLevel1.Text = "Level 1";
-            this.btnLevel1.UseVisualStyleBackColor = true;
+            this.btnLevel1.UseVisualStyleBackColor = false;
             this.btnLevel1.Click += new System.EventHandler(this.btnLevel1_Click_1);
             // 
             // btnLevel4
             // 
-            this.btnLevel4.Font = new System.Drawing.Font("Microsoft Sans Serif", 36F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnLevel4.Location = new System.Drawing.Point(1218, 371);
+            this.btnLevel4.BackColor = System.Drawing.Color.BurlyWood;
+            this.btnLevel4.Font = new System.Drawing.Font("Microsoft Sans Serif", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnLevel4.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.btnLevel4.Location = new System.Drawing.Point(1574, 438);
             this.btnLevel4.Name = "btnLevel4";
-            this.btnLevel4.Size = new System.Drawing.Size(375, 134);
+            this.btnLevel4.Size = new System.Drawing.Size(194, 100);
             this.btnLevel4.TabIndex = 1;
             this.btnLevel4.Text = "Level 4";
-            this.btnLevel4.UseVisualStyleBackColor = true;
+            this.btnLevel4.UseVisualStyleBackColor = false;
             this.btnLevel4.Click += new System.EventHandler(this.btnLevel4_Click);
             // 
             // btnLevel3
             // 
-            this.btnLevel3.Font = new System.Drawing.Font("Microsoft Sans Serif", 36F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnLevel3.Location = new System.Drawing.Point(846, 511);
+            this.btnLevel3.BackColor = System.Drawing.Color.BurlyWood;
+            this.btnLevel3.Font = new System.Drawing.Font("Microsoft Sans Serif", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnLevel3.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.btnLevel3.Location = new System.Drawing.Point(1169, 639);
             this.btnLevel3.Name = "btnLevel3";
-            this.btnLevel3.Size = new System.Drawing.Size(375, 134);
+            this.btnLevel3.Size = new System.Drawing.Size(194, 100);
             this.btnLevel3.TabIndex = 2;
             this.btnLevel3.Text = "Level 3";
-            this.btnLevel3.UseVisualStyleBackColor = true;
+            this.btnLevel3.UseVisualStyleBackColor = false;
             this.btnLevel3.Click += new System.EventHandler(this.btnLevel3_Click_1);
             // 
             // btnLevel2
             // 
-            this.btnLevel2.Font = new System.Drawing.Font("Microsoft Sans Serif", 36F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnLevel2.Location = new System.Drawing.Point(477, 651);
+            this.btnLevel2.BackColor = System.Drawing.Color.BurlyWood;
+            this.btnLevel2.Font = new System.Drawing.Font("Microsoft Sans Serif", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnLevel2.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.btnLevel2.Location = new System.Drawing.Point(657, 332);
             this.btnLevel2.Name = "btnLevel2";
-            this.btnLevel2.Size = new System.Drawing.Size(375, 145);
+            this.btnLevel2.Size = new System.Drawing.Size(194, 100);
             this.btnLevel2.TabIndex = 3;
             this.btnLevel2.Text = "Level 2";
-            this.btnLevel2.UseVisualStyleBackColor = true;
+            this.btnLevel2.UseVisualStyleBackColor = false;
             this.btnLevel2.Click += new System.EventHandler(this.btnLevel2_Click);
             // 
             // btnTestLevel3
             // 
-            this.btnTestLevel3.Location = new System.Drawing.Point(993, 482);
+            this.btnTestLevel3.Location = new System.Drawing.Point(1059, 595);
             this.btnTestLevel3.Name = "btnTestLevel3";
             this.btnTestLevel3.Size = new System.Drawing.Size(75, 23);
             this.btnTestLevel3.TabIndex = 4;
@@ -95,9 +104,9 @@
             // 
             // btnTestLevel4
             // 
-            this.btnTestLevel4.Location = new System.Drawing.Point(1384, 328);
+            this.btnTestLevel4.Location = new System.Drawing.Point(1735, 565);
             this.btnTestLevel4.Name = "btnTestLevel4";
-            this.btnTestLevel4.Size = new System.Drawing.Size(75, 23);
+            this.btnTestLevel4.Size = new System.Drawing.Size(94, 23);
             this.btnTestLevel4.TabIndex = 5;
             this.btnTestLevel4.Text = "button1";
             this.btnTestLevel4.UseVisualStyleBackColor = true;
@@ -105,18 +114,20 @@
             // 
             // btnLevel5
             // 
-            this.btnLevel5.Font = new System.Drawing.Font("Microsoft Sans Serif", 36F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnLevel5.Location = new System.Drawing.Point(1588, 231);
+            this.btnLevel5.BackColor = System.Drawing.Color.BurlyWood;
+            this.btnLevel5.Font = new System.Drawing.Font("Microsoft Sans Serif", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnLevel5.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.btnLevel5.Location = new System.Drawing.Point(1260, 93);
             this.btnLevel5.Name = "btnLevel5";
-            this.btnLevel5.Size = new System.Drawing.Size(375, 134);
+            this.btnLevel5.Size = new System.Drawing.Size(194, 100);
             this.btnLevel5.TabIndex = 6;
             this.btnLevel5.Text = "Level 5";
-            this.btnLevel5.UseVisualStyleBackColor = true;
+            this.btnLevel5.UseVisualStyleBackColor = false;
             this.btnLevel5.Click += new System.EventHandler(this.btnLevel5_Click);
             // 
             // btnTestLevel5
             // 
-            this.btnTestLevel5.Location = new System.Drawing.Point(1677, 198);
+            this.btnTestLevel5.Location = new System.Drawing.Point(1631, 231);
             this.btnTestLevel5.Name = "btnTestLevel5";
             this.btnTestLevel5.Size = new System.Drawing.Size(153, 27);
             this.btnTestLevel5.TabIndex = 7;
@@ -126,7 +137,7 @@
             // 
             // btnTestLevel2
             // 
-            this.btnTestLevel2.Location = new System.Drawing.Point(535, 622);
+            this.btnTestLevel2.Location = new System.Drawing.Point(605, 422);
             this.btnTestLevel2.Name = "btnTestLevel2";
             this.btnTestLevel2.Size = new System.Drawing.Size(75, 23);
             this.btnTestLevel2.TabIndex = 8;
@@ -139,6 +150,8 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.ActiveCaption;
+            this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
+            this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.ClientSize = new System.Drawing.Size(1862, 882);
             this.Controls.Add(this.btnTestLevel2);
             this.Controls.Add(this.btnTestLevel5);
