@@ -11,7 +11,15 @@ namespace GymnasieArbete
         private Dictionary<int, string> svar;
         private Dictionary<int, string> frågaText;
         private int aktuellFråga;
-        private bool ärFelRunda = false;
+
+        //private bool chordMode = false;
+        //private string firstChord = "";
+
+        private int totaltAntalFrågor;
+        private int ordinarieFrågaIndex = 0;      // Ordinarie runda
+        private int felrundaFrågaNummer = 0;      // Felrundor
+        private int totaltFelFrågor = 0;          // Antal frågor i felrundan
+        private bool ärFelRunda = false;          // Är vi i felrundan?
 
         public FormLevel1()
         {
@@ -22,12 +30,9 @@ namespace GymnasieArbete
             this.TopMost = true;
             this.KeyPreview = true;
 
-
-            // Gör att form kan fånga alla tangenter
-            this.KeyPreview = true;
             this.KeyDown += FormLevel1_KeyDown;
 
-            // Initiera listor och dictionary
+            // Initiera frågor och svar
             frågor = new List<int> { 0, 1, 2, 3, 4, 5, 6, 7 };
             felaktigaFrågor = new List<int>();
             svar = new Dictionary<int, string>();
@@ -44,39 +49,43 @@ namespace GymnasieArbete
             svar[7] = "shift+right";
 
             // Frågetexter
-            frågaText[0] = "Hur kopierar jag in något med hjälp av shortcuts?";
+            frågaText[0] = "Hur kopierar jag något med hjälp av shortcuts?";
             frågaText[1] = "Hur klistrar jag in något med hjälp av shortcuts?";
             frågaText[2] = "Hur klipper jag ut något med hjälp av shortcuts?";
-            frågaText[3] = "Hur öppnar man en sökruta för att hitta ett " +
-                            "\r specifikt ord eller en fras i ett dokument eller på en webbsida?";
-            frågaText[4] = "Vad trycker jag på om jag vill ångra mitt föregående steg?";
-            frågaText[5] = "Hur gör man för att skapa en ny fil, fönster eller nytt dokument?";
-            frågaText[6] = "Hur markerar man allt innehåll i det aktuella dokumentet, " +
-                            "\r fönstret eller mappen?";
-            frågaText[7] = "Hur markerar man text eller celler, tecken för tecken, " +
-                            "\r rad för rad eller ord för ord?";
+            frågaText[3] = "Hur öppnar man en sökruta för att hitta ett specifikt ord eller en fras?";
+            frågaText[4] = "Vad trycker man på om man vill ångra mitt föregående steg?";
+            frågaText[5] = "Hur skapar man en ny fil, fönster eller nytt dokument?";
+            frågaText[6] = "Hur markerar man allt innehåll i dokumentet, fönstret eller mappen?";
+            frågaText[7] = "Hur markerar man text eller celler, tecken för tecken, rad för rad eller ord för ord?";
+
+            totaltAntalFrågor = frågor.Count;
 
             VisaNyFråga();
         }
 
         private void VisaNyFråga()
         {
-            // Om inga frågor kvar
             if (frågor.Count == 0)
             {
-                if (!ärFelRunda && felaktigaFrågor.Count > 0)
+                if (felaktigaFrågor.Count > 0)
                 {
                     // Starta felrundan
-                    MessageBox.Show("Nu får du svara på frågorna som blev fel!");
-                    frågor = new List<int>(felaktigaFrågor);
+                    List<int> nyaFrågor = new List<int>(felaktigaFrågor);
                     felaktigaFrågor.Clear();
+
+                    frågor = nyaFrågor;
+                    aktuellFråga = 0;
+                    felrundaFrågaNummer = 0;
+                    totaltFelFrågor = frågor.Count;
                     ärFelRunda = true;
-                    VisaNyFråga(); // visa första frågan direkt
+
+                    MessageBox.Show("Du måste göra om frågorna som du svarade fel på!");
+                    VisaNyFråga();
                     return;
                 }
                 else
                 {
-                    // Alla frågor, inklusive felrundan, är klara
+                    // Alla frågor är korrekt besvarade
                     GameState.Level1Klar = true;
                     MessageBox.Show("Alla frågor rätt! Du kan gå vidare till nästa nivå!");
 
@@ -87,23 +96,28 @@ namespace GymnasieArbete
                 }
             }
 
-            // Visa nästa fråga
             aktuellFråga = frågor[0];
             lblFråga.Text = frågaText[aktuellFråga];
             tbxSvar.Clear();
+
+            // Visa frågenummer
+            if (ärFelRunda)
+            {
+                lblFrågeNummer.Text = $"Felrunda: Fråga {felrundaFrågaNummer + 1} av {totaltFelFrågor}";
+            }
+            else
+            {
+                lblFrågeNummer.Text = $"Fråga {ordinarieFrågaIndex + 1} av {totaltAntalFrågor}";
+            }
         }
 
         private void FormLevel1_KeyDown(object sender, KeyEventArgs e)
         {
-            // Tillåt Alt+F4 att stänga form
             if (e.Alt && e.KeyCode == Keys.F4)
-            {
                 return; // låt Windows hantera stängning
-            }
 
             if (frågor.Count == 0) return;
 
-            // Ignorera rena modifierartangenter
             if (e.KeyCode == Keys.ControlKey || e.KeyCode == Keys.ShiftKey || e.KeyCode == Keys.Menu)
                 return;
 
@@ -113,11 +127,20 @@ namespace GymnasieArbete
             if (e.Shift) kombination += "shift+";
 
             kombination += e.KeyCode.ToString().ToLower();
-
-            // Visa tangentkombinationen i textrutan
             tbxSvar.Text = kombination;
 
-            e.Handled = true; // endast egna kombinationer
+            e.Handled = true;
+        }
+
+        protected override bool ProcessCmdKey(ref Message msg, Keys keyData)
+        {
+            if (keyData == Keys.Tab)
+            {
+                tbxSvar.Text = "tab";
+                return true;
+            }
+
+            return base.ProcessCmdKey(ref msg, keyData);
         }
 
         private void btnNästa_Click(object sender, EventArgs e)
@@ -129,12 +152,7 @@ namespace GymnasieArbete
             if (användarSvar == svar[aktuellFråga])
             {
                 MessageBox.Show("Rätt!");
-
-                // Lägg till poäng **bara om det inte är felrunda**
-                if (!ärFelRunda)
-                {
-                    GameState.Score += 5;
-                }
+                if (!ärFelRunda) GameState.Score += 5;
             }
             else
             {
@@ -145,21 +163,18 @@ namespace GymnasieArbete
 
             lblScore.Text = "Poäng: " + GameState.Score;
 
-            // Ta bort aktuell fråga och visa nästa
+            // Uppdatera frågenummer
+            if (ärFelRunda)
+                felrundaFrågaNummer++;
+            else
+                ordinarieFrågaIndex++;
+
             frågor.RemoveAt(0);
             VisaNyFråga();
         }
 
-
-
-        private void tbxSvar_TextChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void lblFråga_Click(object sender, EventArgs e)
-        {
-
-        }
+        private void tbxSvar_TextChanged(object sender, EventArgs e) { }
+        private void lblFråga_Click(object sender, EventArgs e) { }
+        private void FormLevel1_Load(object sender, EventArgs e) { }
     }
 }

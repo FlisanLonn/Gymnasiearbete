@@ -1,5 +1,4 @@
-﻿using GymnasieArbete;
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Windows.Forms;
 
@@ -12,24 +11,32 @@ namespace GymnasieArbete
         private Dictionary<int, string> svar;
         private Dictionary<int, string> frågaText;
         private int aktuellFråga;
-        private bool ärFelRunda = false;
 
         private bool chordMode = false;
         private string firstChord = "";
 
+        private int totaltAntalFrågor;
+        private int ordinarieFrågaIndex = 0;   // Ordinarie runda
+        private int felrundaFrågaNummer = 0;   // Felrundor
+        private int totaltFelFrågor = 0;       // Antal frågor i felrundan
+        private bool ärFelRunda = false;       // Är vi i felrundan?
+
         public FormLevel2()
         {
             InitializeComponent();
-
             this.FormBorderStyle = FormBorderStyle.None;
             this.WindowState = FormWindowState.Maximized;
             this.TopMost = true;
             this.KeyPreview = true;
-            this.KeyPreview = true;
-
             this.KeyDown += FormLevel2_KeyDown;
 
-            frågor = new List<int> { 0, 1, 2, 3, 4, 5 };
+            InitieraFrågorOchSvar();
+            VisaNyFråga();
+        }
+
+        private void InitieraFrågorOchSvar()
+        {
+            frågor = new List<int> { 0, 1, 2, 3, 4, 5, 6 };
             felaktigaFrågor = new List<int>();
             svar = new Dictionary<int, string>();
             frågaText = new Dictionary<int, string>();
@@ -41,38 +48,43 @@ namespace GymnasieArbete
             svar[3] = "ctrl+up";
             svar[4] = "shift+right";
             svar[5] = "ctrl+n";
+            svar[6] = "shift+tab";
 
-            // Frågor
-            frågaText[0] = "Hur kommenterar man många rader kod?";
-            frågaText[1] = "Hur avkommenterar man många rader kod?";
+            // Frågetexter
+            frågaText[0] = "Vilken tangentkombination använder du för att \rkommentera flera rader kod i Visual Studio?";
+            frågaText[1] = "Vilken tangentkombination använder man för att \ravkommentera många rader kod i Visual Studio?";
             frågaText[2] = "Vilken knapp trycker man för rätt radavstånd?";
-            frågaText[3] = "Hur stannar man i samma rad?";
+            frågaText[3] = "Hur stannar man i samma rad i Visual Studio?";
             frågaText[4] = "Hur markerar man text/celler stegvis?";
             frågaText[5] = "Hur öppnar man en ny fil/fönster?";
+            frågaText[6] = "Hur flyttar du ett markerat kodblock \reller rad åt vänster (minskar indentering)?";
 
-            VisaNyFråga();
+            totaltAntalFrågor = frågor.Count;
         }
 
         private void VisaNyFråga()
         {
             if (frågor.Count == 0)
             {
-                if (!ärFelRunda && felaktigaFrågor.Count > 0)
+                if (felaktigaFrågor.Count > 0)
                 {
                     // Starta felrundan
-                    MessageBox.Show("Nu får du svara på frågorna som blev fel!");
                     frågor = new List<int>(felaktigaFrågor);
                     felaktigaFrågor.Clear();
+                    aktuellFråga = 0;
+                    felrundaFrågaNummer = 0;
+                    totaltFelFrågor = frågor.Count;
                     ärFelRunda = true;
-                    VisaNyFråga(); // visa första frågan direkt
+
+                    MessageBox.Show("Du måste göra om frågorna som du svarade fel på!");
+                    VisaNyFråga();
                     return;
                 }
                 else
                 {
-                    // Alla frågor, inklusive felrundan, är klara
+                    // Alla frågor är korrekt besvarade
                     GameState.Level2Klar = true;
                     MessageBox.Show("Alla frågor rätt! Du kan gå vidare till nästa nivå!");
-
                     Levels levels = new Levels();
                     levels.Show();
                     this.Hide();
@@ -83,22 +95,29 @@ namespace GymnasieArbete
             aktuellFråga = frågor[0];
             lblFråga.Text = frågaText[aktuellFråga];
             tbxSvar.Clear();
-
             chordMode = false;
             firstChord = "";
+
+            // Visa frågenummer
+            if (ärFelRunda)
+            {
+                lblFrågeNummer.Text = $"Felrunda: Fråga {felrundaFrågaNummer + 1} av {totaltFelFrågor}";
+            }
+            else
+            {
+                lblFrågeNummer.Text = $"Fråga {ordinarieFrågaIndex + 1} av {totaltAntalFrågor}";
+            }
         }
 
         private void FormLevel2_KeyDown(object sender, KeyEventArgs e)
         {
-            // Tillåt Alt+F4 och Ctrl+F4 att stänga form
+            // Ignorera Alt+F4 / Ctrl+F4
             if ((e.Alt && e.KeyCode == Keys.F4) || (e.Control && e.KeyCode == Keys.F4))
-            {
-                return; // låt Windows hantera det
-            }
+                return;
 
             if (frågor.Count == 0) return;
 
-            // Chord start: Ctrl+K
+            // Hantera chord-mode (ctrl+k)
             if (e.Control && e.KeyCode == Keys.K)
             {
                 chordMode = true;
@@ -107,7 +126,6 @@ namespace GymnasieArbete
                 return;
             }
 
-            // Chord slut
             if (chordMode)
             {
                 string second = e.KeyCode.ToString().ToLower();
@@ -116,27 +134,33 @@ namespace GymnasieArbete
                 return;
             }
 
-            // Ignorera rena modifierartangenter
+            // Ignorera modifieringstangenter
             if (e.KeyCode == Keys.ControlKey || e.KeyCode == Keys.ShiftKey || e.KeyCode == Keys.Menu)
                 return;
 
-            // Vanliga kombinationer
+            // Bygg tangentkombination
             string kombination = "";
             if (e.Control) kombination += "ctrl+";
             if (e.Alt) kombination += "alt+";
             if (e.Shift) kombination += "shift+";
-
             kombination += e.KeyCode.ToString().ToLower();
             tbxSvar.Text = kombination;
         }
 
-        // Fånga TAB-tangent
         protected override bool ProcessCmdKey(ref Message msg, Keys keyData)
         {
-            if (keyData == Keys.Tab)
+            // Kolla om Tab trycks med Shift
+            if ((keyData & Keys.KeyCode) == Keys.Tab)
             {
-                tbxSvar.Text = "tab";
-                return true;
+                if ((keyData & Keys.Shift) == Keys.Shift)
+                {
+                    tbxSvar.Text = "shift+tab";
+                }
+                else
+                {
+                    tbxSvar.Text = "tab";
+                }
+                return true; // Stoppar vidare hantering
             }
 
             return base.ProcessCmdKey(ref msg, keyData);
@@ -151,12 +175,7 @@ namespace GymnasieArbete
             if (användarSvar == svar[aktuellFråga])
             {
                 MessageBox.Show("Rätt!");
-
-                // Lägg till poäng **bara om det inte är felrunda**
-                if (!ärFelRunda)
-                {
-                    GameState.Score += 5;
-                }
+                if (!ärFelRunda) GameState.Score += 5;
             }
             else
             {
@@ -165,33 +184,27 @@ namespace GymnasieArbete
                     felaktigaFrågor.Add(aktuellFråga);
             }
 
-            lblScore.Text = "Poäng: " + GameState.Score;
+            UppdateraScore();
 
-            // Ta bort aktuell fråga och visa nästa
+            // Uppdatera frågenummer
+            if (ärFelRunda)
+                felrundaFrågaNummer++;
+            else
+                ordinarieFrågaIndex++;
+
             frågor.RemoveAt(0);
             VisaNyFråga();
         }
 
-
-
-        private void tbxSvar_TextChanged(object sender, EventArgs e)
+        private void UppdateraScore()
         {
-
+            lblScore.Text = "Poäng: " + GameState.Score;
         }
 
-        private void lblFråga_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void FormLevel2_Load(object sender, EventArgs e)
-        {
-
-        }
-
-        private void label1_Click(object sender, EventArgs e)
-        {
-
-        }
+        // Eventhandlers som är tomma
+        private void tbxSvar_TextChanged(object sender, EventArgs e) { }
+        private void lblFråga_Click(object sender, EventArgs e) { }
+        private void FormLevel2_Load(object sender, EventArgs e) { }
+        private void label1_Click(object sender, EventArgs e) { }
     }
 }

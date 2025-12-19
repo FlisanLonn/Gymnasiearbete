@@ -17,6 +17,8 @@ namespace GymnasieArbete
         {
             InitializeComponent();
 
+            GameState.VisaGenvägar = false;
+
             this.FormBorderStyle = FormBorderStyle.None;
             this.WindowState = FormWindowState.Maximized;
             this.TopMost = true;
@@ -43,6 +45,11 @@ namespace GymnasieArbete
             {
                 c.Left = (this.ClientSize.Width - c.Width) / 2;
             }
+        }
+
+        private void Start_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }

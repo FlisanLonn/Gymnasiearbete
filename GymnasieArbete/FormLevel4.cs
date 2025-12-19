@@ -15,6 +15,12 @@ namespace GymnasieArbete
         private string valtSvar = ""; // Lagrar användarens val
         private Button valtKnapp = null; // Håller koll på vilken knapp som är vald
         private bool ärFelRunda = false;
+
+        private int totaltAntalFrågor;
+        private int ordinarieFrågaIndex = 0; // Håller koll på vilken fråga man är på i ordinarie runda
+        private int felrundaFrågaNummer = 0; // Håller koll på frågenummer i felrundan
+        private int totaltFelFrågor = 0; // Totalt antal frågor i felrundan
+
         public FormLevel4()
         {
             InitializeComponent();
@@ -44,19 +50,19 @@ namespace GymnasieArbete
 
             frågor.Add("Vilket kommando används för att gå in i en mapp/katalog?");
             rättSvar.Add("cd + fil");
-            alternativ.Add(new List<string> { "cd + fil", "go", "open folder", "cd..", "dir" });
+            alternativ.Add(new List<string> { "cd..", "go", "open folder", "cd + fil", "dir" });
 
             frågor.Add("Vilket kommando skapar en ny tom fil?");
             rättSvar.Add("touch + filnamn");
-            alternativ.Add(new List<string> { "touch + filnamn", "newfile", "makefile", "cls", "mkdir" });
+            alternativ.Add(new List<string> { "newfile", "touch + filnamn", "makefile", "cls", "mkdir" });
 
             frågor.Add("Vilket kommando går upp en nivå i katalogstrukturen?");
             rättSvar.Add("cd..");
-            alternativ.Add(new List<string> { "cd..", "cd /up", "exit", "back", "return" });
+            alternativ.Add(new List<string> { "return", "cd /up", "exit", "back", "cd.." });
 
             frågor.Add("Vilket kommando skapar en ny mapp?");
             rättSvar.Add("mkdir");
-            alternativ.Add(new List<string> { "mkdir", "newfolder", "createmap", "dir", "md" });
+            alternativ.Add(new List<string> { "createmap", "newfolder", "mkdir", "dir", "md" });
 
             frågor.Add("Vilket kommando rensar terminalens text?");
             rättSvar.Add("cls");
@@ -64,11 +70,13 @@ namespace GymnasieArbete
 
             frågor.Add("Vilket kommando används för att söka efter text i filer?");
             rättSvar.Add("find");
-            alternativ.Add(new List<string> { "find", "search", "grep", "locate", "dir /s" });
+            alternativ.Add(new List<string> { "grep", "search", "find", "locate", "dir /s" });
 
             frågor.Add("Vilket kommando byter namn på en fil?");
             rättSvar.Add("ren gammalfilnamn nyfilnamn");
-            alternativ.Add(new List<string> { "ren gammalfilnamn nyfilnamn", "renamefile", "mv", "newname", "setname" });
+            alternativ.Add(new List<string> { "setname", "renamefile", "mv", "newname", "ren gammalfilnamn nyfilnamn" });
+
+            totaltAntalFrågor = frågor.Count;
         }
 
         private void KnytKnappar()
@@ -84,7 +92,7 @@ namespace GymnasieArbete
         {
             if (aktuellFrågaIndex >= frågor.Count)
             {
-                // Om det finns felaktiga frågor, repetera dem
+                // Starta felrunda om det finns felaktiga frågor
                 if (felaktigaFrågor.Count > 0)
                 {
                     List<string> nyaFrågor = new List<string>();
@@ -101,42 +109,56 @@ namespace GymnasieArbete
                     frågor = nyaFrågor;
                     rättSvar = nyaRättSvar;
                     alternativ = nyaAlternativ;
+
+                    totaltFelFrågor = frågor.Count;
+                    felrundaFrågaNummer = 0; // starta från första felrundan
+
                     felaktigaFrågor.Clear();
                     aktuellFrågaIndex = 0;
-                    ärFelRunda = true; // ← här sätter vi felrundan till true
+                    ärFelRunda = true;
 
                     MessageBox.Show("Du måste göra om frågorna som du svarade fel på!");
                     VisaFråga();
                     return;
-                    
                 }
                 else
                 {
-                    // Alla frågor är rätt – gå vidare till nästa level
+                    // Alla frågor är rätt
                     GameState.Level4Klar = true;
                     MessageBox.Show("Grattis! Du klarade Level 4. Nu går vi vidare till Level 5.");
 
-                    FormLevel5 level5 = new FormLevel5();
-                    level5.Show();
-                    this.Close();
+                    Levels levels = new Levels();
+                    levels.Show();
+                    this.Hide();
                     
                     return;
                 }
             }
 
-            // Visa nästa fråga
+            // Visa frågetext och alternativ
             lblFråga.Text = frågor[aktuellFrågaIndex];
             btnFörslag1.Text = alternativ[aktuellFrågaIndex][0];
             btnFörslag2.Text = alternativ[aktuellFrågaIndex][1];
             btnFörslag3.Text = alternativ[aktuellFrågaIndex][2];
             btnFörslag4.Text = alternativ[aktuellFrågaIndex][3];
             btnFörslag5.Text = alternativ[aktuellFrågaIndex][4];
+
             valtSvar = "";
 
             if (valtKnapp != null)
             {
                 valtKnapp.BackColor = SystemColors.Control;
                 valtKnapp = null;
+            }
+
+            // Visa frågenummer
+            if (ärFelRunda)
+            {
+                lblFrågeNummer.Text = $"Felrunda: Fråga {felrundaFrågaNummer + 1} av {totaltFelFrågor}";
+            }
+            else
+            {
+                lblFrågeNummer.Text = $"Fråga {ordinarieFrågaIndex + 1} av {totaltAntalFrågor}";
             }
         }
 
@@ -160,38 +182,40 @@ namespace GymnasieArbete
                 return;
             }
 
+            // Kontrollera rätt/fel
             if (valtSvar.ToLower() == rättSvar[aktuellFrågaIndex].ToLower())
             {
                 MessageBox.Show("Rätt!");
-                if (!ärFelRunda) // ← poäng bara om det inte är felrundan
-                {
-                    GameState.Score += 5;
-                }
+                if (!ärFelRunda) GameState.Score += 5;
             }
             else
             {
                 MessageBox.Show("Fel! Rätt svar är: " + rättSvar[aktuellFrågaIndex]);
-                if (!felaktigaFrågor.Contains(aktuellFrågaIndex))
-                    felaktigaFrågor.Add(aktuellFrågaIndex);
+                if (!felaktigaFrågor.Contains(aktuellFrågaIndex)) felaktigaFrågor.Add(aktuellFrågaIndex);
             }
 
             UppdateraScore();
+
+            // Öka index
             aktuellFrågaIndex++;
+
+            // Om vi är i ordinarie runda, uppdatera ordinarieFrågaIndex
+            if (!ärFelRunda) ordinarieFrågaIndex++;
+
+            // Om vi är i felrunda, uppdatera felrunda nummer
+            if (ärFelRunda) felrundaFrågaNummer++;
+
+            // Visa nästa fråga direkt
             VisaFråga();
         }
 
         private void UppdateraScore()
         {
-            lblScore4.Text = "Poäng: " + GameState.Score; // OBS: använder labeln från designern
+            lblScore4.Text = "Poäng: " + GameState.Score;
         }
 
-        private void lblFråga_Click(object sender, EventArgs e)
-        {
-        }
-
-        private void btnFörslag4_Click(object sender, EventArgs e)
-        {
-
-        }
+        private void lblFråga_Click(object sender, EventArgs e) { }
+        private void btnFörslag4_Click(object sender, EventArgs e) { }
+        private void FormLevel4_Load(object sender, EventArgs e) { }
     }
 }

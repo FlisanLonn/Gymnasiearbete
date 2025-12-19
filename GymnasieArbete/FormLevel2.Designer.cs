@@ -33,6 +33,7 @@
             this.label1 = new System.Windows.Forms.Label();
             this.tbxSvar = new System.Windows.Forms.TextBox();
             this.lblScore = new System.Windows.Forms.Label();
+            this.lblFrågeNummer = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
             // btnNästa
@@ -87,12 +88,22 @@
             this.lblScore.TabIndex = 21;
             this.lblScore.Text = "Poäng: ";
             // 
+            // lblFrågeNummer
+            // 
+            this.lblFrågeNummer.AutoSize = true;
+            this.lblFrågeNummer.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblFrågeNummer.Location = new System.Drawing.Point(1549, 35);
+            this.lblFrågeNummer.Name = "lblFrågeNummer";
+            this.lblFrågeNummer.Size = new System.Drawing.Size(0, 36);
+            this.lblFrågeNummer.TabIndex = 22;
+            // 
             // FormLevel2
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(214)))), ((int)(((byte)(68)))));
+            this.BackColor = System.Drawing.Color.BurlyWood;
             this.ClientSize = new System.Drawing.Size(1723, 796);
+            this.Controls.Add(this.lblFrågeNummer);
             this.Controls.Add(this.lblScore);
             this.Controls.Add(this.btnNästa);
             this.Controls.Add(this.lblFråga);
@@ -113,5 +124,6 @@
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.TextBox tbxSvar;
         private System.Windows.Forms.Label lblScore;
+        private System.Windows.Forms.Label lblFrågeNummer;
     }
 }

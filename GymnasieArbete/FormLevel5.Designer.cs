@@ -28,14 +28,15 @@
             this.btnFörslag1 = new System.Windows.Forms.Button();
             this.btnFörslag0 = new System.Windows.Forms.Button();
             this.btnNästa = new System.Windows.Forms.Button();
-            this.label1 = new System.Windows.Forms.Label();
+            this.lblFråga1 = new System.Windows.Forms.Label();
             this.btnL5_4 = new System.Windows.Forms.Button();
             this.btnL5_5 = new System.Windows.Forms.Button();
             this.btnL5_3 = new System.Windows.Forms.Button();
             this.btnL5_2 = new System.Windows.Forms.Button();
             this.btnL5_1 = new System.Windows.Forms.Button();
-            this.btnNästa_ = new System.Windows.Forms.Button();
+            this.btnNästa1 = new System.Windows.Forms.Button();
             this.lblScore5 = new System.Windows.Forms.Label();
+            this.lblFrågeNummer = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
             // lblFråga
@@ -98,31 +99,32 @@
             this.btnNästa.Text = "Nästa";
             this.btnNästa.UseVisualStyleBackColor = true;
             // 
-            // label1
+            // lblFråga1
             // 
-            this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 22.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(454, 182);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(858, 42);
-            this.label1.TabIndex = 12;
-            this.label1.Text = "Hur tar du reda på vilken Windows-version du har?";
+            this.lblFråga1.AutoSize = true;
+            this.lblFråga1.Font = new System.Drawing.Font("Microsoft Sans Serif", 22.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblFråga1.Location = new System.Drawing.Point(454, 182);
+            this.lblFråga1.Name = "lblFråga1";
+            this.lblFråga1.Size = new System.Drawing.Size(858, 42);
+            this.lblFråga1.TabIndex = 12;
+            this.lblFråga1.Text = "Hur tar du reda på vilken Windows-version du har?";
+            this.lblFråga1.Click += new System.EventHandler(this.lblFråga1_Click);
             // 
             // btnL5_4
             // 
             this.btnL5_4.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnL5_4.Location = new System.Drawing.Point(409, 534);
+            this.btnL5_4.Location = new System.Drawing.Point(374, 524);
             this.btnL5_4.Name = "btnL5_4";
-            this.btnL5_4.Size = new System.Drawing.Size(320, 123);
+            this.btnL5_4.Size = new System.Drawing.Size(366, 165);
             this.btnL5_4.TabIndex = 11;
             this.btnL5_4.UseVisualStyleBackColor = true;
             // 
             // btnL5_5
             // 
             this.btnL5_5.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnL5_5.Location = new System.Drawing.Point(647, 302);
+            this.btnL5_5.Location = new System.Drawing.Point(1044, 302);
             this.btnL5_5.Name = "btnL5_5";
-            this.btnL5_5.Size = new System.Drawing.Size(320, 123);
+            this.btnL5_5.Size = new System.Drawing.Size(366, 165);
             this.btnL5_5.TabIndex = 10;
             this.btnL5_5.UseVisualStyleBackColor = true;
             this.btnL5_5.Click += new System.EventHandler(this.btnL5_5_Click);
@@ -130,41 +132,40 @@
             // btnL5_3
             // 
             this.btnL5_3.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnL5_3.Location = new System.Drawing.Point(1125, 302);
+            this.btnL5_3.Location = new System.Drawing.Point(615, 302);
             this.btnL5_3.Name = "btnL5_3";
-            this.btnL5_3.Size = new System.Drawing.Size(320, 123);
+            this.btnL5_3.Size = new System.Drawing.Size(366, 165);
             this.btnL5_3.TabIndex = 9;
             this.btnL5_3.UseVisualStyleBackColor = true;
             // 
             // btnL5_2
             // 
             this.btnL5_2.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnL5_2.Location = new System.Drawing.Point(162, 302);
+            this.btnL5_2.Location = new System.Drawing.Point(883, 524);
             this.btnL5_2.Name = "btnL5_2";
-            this.btnL5_2.Size = new System.Drawing.Size(320, 123);
+            this.btnL5_2.Size = new System.Drawing.Size(366, 165);
             this.btnL5_2.TabIndex = 8;
             this.btnL5_2.UseVisualStyleBackColor = true;
-            this.btnL5_2.Click += new System.EventHandler(this.btnL5_2_Click);
             // 
             // btnL5_1
             // 
             this.btnL5_1.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnL5_1.Location = new System.Drawing.Point(950, 534);
+            this.btnL5_1.Location = new System.Drawing.Point(161, 302);
             this.btnL5_1.Name = "btnL5_1";
-            this.btnL5_1.Size = new System.Drawing.Size(320, 125);
+            this.btnL5_1.Size = new System.Drawing.Size(366, 165);
             this.btnL5_1.TabIndex = 7;
             this.btnL5_1.UseVisualStyleBackColor = true;
             // 
-            // btnNästa_
+            // btnNästa1
             // 
-            this.btnNästa_.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnNästa_.Location = new System.Drawing.Point(1368, 689);
-            this.btnNästa_.Name = "btnNästa_";
-            this.btnNästa_.Size = new System.Drawing.Size(118, 59);
-            this.btnNästa_.TabIndex = 15;
-            this.btnNästa_.Text = "Nästa";
-            this.btnNästa_.UseVisualStyleBackColor = true;
-            this.btnNästa_.Click += new System.EventHandler(this.btnNästa__Click);
+            this.btnNästa1.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnNästa1.Location = new System.Drawing.Point(1329, 701);
+            this.btnNästa1.Name = "btnNästa1";
+            this.btnNästa1.Size = new System.Drawing.Size(157, 70);
+            this.btnNästa1.TabIndex = 15;
+            this.btnNästa1.Text = "Nästa";
+            this.btnNästa1.UseVisualStyleBackColor = true;
+            this.btnNästa1.Click += new System.EventHandler(this.btnNästa1_Click);
             // 
             // lblScore5
             // 
@@ -176,13 +177,23 @@
             this.lblScore5.TabIndex = 16;
             this.lblScore5.Text = "Poäng: ";
             // 
+            // lblFrågeNummer
+            // 
+            this.lblFrågeNummer.AutoSize = true;
+            this.lblFrågeNummer.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblFrågeNummer.Location = new System.Drawing.Point(1196, 29);
+            this.lblFrågeNummer.Name = "lblFrågeNummer";
+            this.lblFrågeNummer.Size = new System.Drawing.Size(0, 36);
+            this.lblFrågeNummer.TabIndex = 18;
+            // 
             // FormLevel5
             // 
-            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(214)))), ((int)(((byte)(68)))));
+            this.BackColor = System.Drawing.Color.BurlyWood;
             this.ClientSize = new System.Drawing.Size(1864, 760);
+            this.Controls.Add(this.lblFrågeNummer);
             this.Controls.Add(this.lblScore5);
-            this.Controls.Add(this.btnNästa_);
-            this.Controls.Add(this.label1);
+            this.Controls.Add(this.btnNästa1);
+            this.Controls.Add(this.lblFråga1);
             this.Controls.Add(this.btnL5_4);
             this.Controls.Add(this.btnL5_5);
             this.Controls.Add(this.btnL5_3);
@@ -203,13 +214,14 @@
         private System.Windows.Forms.Button btnFörslag1;
         private System.Windows.Forms.Button btnFörslag0;
         private System.Windows.Forms.Button btnNästa;
-        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label lblFråga1;
         private System.Windows.Forms.Button btnL5_4;
         private System.Windows.Forms.Button btnL5_5;
         private System.Windows.Forms.Button btnL5_3;
         private System.Windows.Forms.Button btnL5_2;
         private System.Windows.Forms.Button btnL5_1;
-        private System.Windows.Forms.Button btnNästa_;
+        private System.Windows.Forms.Button btnNästa1;
         private System.Windows.Forms.Label lblScore5;
+        private System.Windows.Forms.Label lblFrågeNummer;
     }
 }

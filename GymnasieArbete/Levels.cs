@@ -11,18 +11,40 @@ namespace GymnasieArbete
         public Levels()
         {
             InitializeComponent();
-            this.Load += Levels_Load;
+
+
+            //this.Load += Levels_Load;
 
             this.FormBorderStyle = FormBorderStyle.None;
             this.WindowState = FormWindowState.Maximized;
             this.TopMost = true;
             this.KeyPreview = true;
+            
+            this.Load += Levels_Load_1;  
+
+
+
         }
 
-        private void Levels_Load(object sender, EventArgs e)
+
+        
+        private void Levels_Load_1(object sender, EventArgs e)
         {
-            // Lås knappar tills tidigare nivåer är klara
-          
+            if (!GameState.VisaGenvägar)
+            {
+                btnTestLevel2.Visible = false;
+                btnTestLevel3.Visible = false;
+                btnTestLevel4.Visible = false;
+                btnTestLevel5.Visible = false;
+            }
+            else
+            {
+                btnTestLevel2.Visible = true;
+                btnTestLevel3.Visible = true;
+                btnTestLevel4.Visible = true;
+                btnTestLevel5.Visible = true;
+            }
+
         }
 
         private void btnLevel1_Click_1(object sender, EventArgs e)
@@ -107,7 +129,6 @@ namespace GymnasieArbete
             FormLevel5 level5 = new FormLevel5();
             level5.Show();
         }
-
 
 
     }

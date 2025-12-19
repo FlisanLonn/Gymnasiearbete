@@ -15,6 +15,9 @@ namespace GymnasieArbete
         public static bool Level4Klar = false;
         public static bool Level5Klar = false;
 
+        public static bool SpeletKlarat = false;   
+        public static bool VisaGenvägar = false;
+
         // Poängsystem
         public static int Score = 0;
     }

@@ -33,13 +33,15 @@
             // 
             // btnStart
             // 
+            this.btnStart.BackColor = System.Drawing.Color.BurlyWood;
             this.btnStart.Font = new System.Drawing.Font("Microsoft Sans Serif", 36F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnStart.ForeColor = System.Drawing.Color.SaddleBrown;
             this.btnStart.Location = new System.Drawing.Point(835, 404);
             this.btnStart.Name = "btnStart";
             this.btnStart.Size = new System.Drawing.Size(400, 225);
             this.btnStart.TabIndex = 0;
             this.btnStart.Text = "Start";
-            this.btnStart.UseVisualStyleBackColor = true;
+            this.btnStart.UseVisualStyleBackColor = false;
             this.btnStart.Click += new System.EventHandler(this.btnStart_Click);
             // 
             // Start
@@ -51,6 +53,7 @@
             this.Controls.Add(this.btnStart);
             this.Name = "Start";
             this.Text = "Start";
+            this.Load += new System.EventHandler(this.Start_Load);
             this.ResumeLayout(false);
 
         }

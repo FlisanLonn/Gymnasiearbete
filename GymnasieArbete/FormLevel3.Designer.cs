@@ -34,6 +34,7 @@
             this.tbxSvar = new System.Windows.Forms.TextBox();
             this.lblScore = new System.Windows.Forms.Label();
             this.lblScore3 = new System.Windows.Forms.Label();
+            this.lblFrågeNummer = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
             // btnNästa
@@ -67,7 +68,6 @@
             this.label1.Size = new System.Drawing.Size(131, 36);
             this.label1.TabIndex = 22;
             this.label1.Text = "Ditt svar:";
-            this.label1.Click += new System.EventHandler(this.label1_Click);
             // 
             // tbxSvar
             // 
@@ -95,12 +95,22 @@
             this.lblScore3.TabIndex = 28;
             this.lblScore3.Text = "Poäng: ";
             // 
+            // lblFrågeNummer
+            // 
+            this.lblFrågeNummer.AutoSize = true;
+            this.lblFrågeNummer.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblFrågeNummer.Location = new System.Drawing.Point(1606, 26);
+            this.lblFrågeNummer.Name = "lblFrågeNummer";
+            this.lblFrågeNummer.Size = new System.Drawing.Size(0, 36);
+            this.lblFrågeNummer.TabIndex = 29;
+            // 
             // FormLevel3
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(214)))), ((int)(((byte)(68)))));
+            this.BackColor = System.Drawing.Color.BurlyWood;
             this.ClientSize = new System.Drawing.Size(1871, 815);
+            this.Controls.Add(this.lblFrågeNummer);
             this.Controls.Add(this.lblScore3);
             this.Controls.Add(this.lblScore);
             this.Controls.Add(this.btnNästa);
@@ -109,6 +119,7 @@
             this.Controls.Add(this.tbxSvar);
             this.Name = "FormLevel3";
             this.Text = "FormLevel3";
+            this.Load += new System.EventHandler(this.FormLevel3_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -122,5 +133,6 @@
         private System.Windows.Forms.TextBox tbxSvar;
         private System.Windows.Forms.Label lblScore;
         private System.Windows.Forms.Label lblScore3;
+        private System.Windows.Forms.Label lblFrågeNummer;
     }
 }
