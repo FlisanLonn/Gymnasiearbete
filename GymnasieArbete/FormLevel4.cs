@@ -44,35 +44,35 @@ namespace GymnasieArbete
             felaktigaFrågor = new List<int>();
 
             // Frågor och svar
-            frågor.Add("Vilket kommando listar alla filer och mappar i den aktuella katalogen?");
+            frågor.Add("Vilket kommando listar alla filer och mappar i den aktuella katalogen? (Du är i kommandotolken)");
             rättSvar.Add("dir");
             alternativ.Add(new List<string> { "dir", "ls", "cd", "mkdir", "md" });
 
-            frågor.Add("Vilket kommando används för att gå in i en mapp/katalog?");
+            frågor.Add("Vilket kommando används för att gå in i en mapp/katalog? (Du är i kommandotolken)");
             rättSvar.Add("cd + fil");
             alternativ.Add(new List<string> { "cd..", "go", "open folder", "cd + fil", "dir" });
 
-            frågor.Add("Vilket kommando skapar en ny tom fil?");
+            frågor.Add("Vilket kommando skapar en ny tom fil? (Du är i kommandotolken)");
             rättSvar.Add("touch + filnamn");
             alternativ.Add(new List<string> { "newfile", "touch + filnamn", "makefile", "cls", "mkdir" });
 
-            frågor.Add("Vilket kommando går upp en nivå i katalogstrukturen?");
+            frågor.Add("Vilket kommando går upp en nivå i katalogstrukturen? (Du är i kommandotolken)");
             rättSvar.Add("cd..");
             alternativ.Add(new List<string> { "return", "cd /up", "exit", "back", "cd.." });
 
-            frågor.Add("Vilket kommando skapar en ny mapp?");
+            frågor.Add("Vilket kommando skapar en ny mapp? (Du är i kommandotolken)");
             rättSvar.Add("mkdir");
             alternativ.Add(new List<string> { "createmap", "newfolder", "mkdir", "dir", "md" });
 
-            frågor.Add("Vilket kommando rensar terminalens text?");
+            frågor.Add("Vilket kommando rensar terminalens text? (Du är i kommandotolken)");
             rättSvar.Add("cls");
             alternativ.Add(new List<string> { "cls", "clearterminal", "wipe", "reset", "clear" });
 
-            frågor.Add("Vilket kommando används för att söka efter text i filer?");
+            frågor.Add("Vilket kommando används för att söka efter text i filer? (Du är i kommandotolken)");
             rättSvar.Add("find");
             alternativ.Add(new List<string> { "grep", "search", "find", "locate", "dir /s" });
 
-            frågor.Add("Vilket kommando byter namn på en fil?");
+            frågor.Add("Vilket kommando byter namn på en fil? (Du är i kommandotolken)");
             rättSvar.Add("ren gammalfilnamn nyfilnamn");
             alternativ.Add(new List<string> { "setname", "renamefile", "mv", "newname", "ren gammalfilnamn nyfilnamn" });
 

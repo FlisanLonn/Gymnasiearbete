@@ -51,7 +51,7 @@ namespace GymnasieArbete
 
             // Frågor och svar
             frågor.Add("Hur tar du reda på vilken Windows-version du har?");
-            rättSvar.Add(new List<string> { "windows+r, skriv “winver” + enter" });
+            rättSvar.Add(new List<string> { "windows+r, skriv “winver” + enter", "settings → system → about" });
             alternativ.Add(new List<string> {
                 "settings → system → about",
                 "ctrl+r",
@@ -80,7 +80,7 @@ namespace GymnasieArbete
                 "ctrl + prtsc"
             });
 
-            frågor.Add("Hur öppnar man CMD snabbt via Windows-knappen?");
+            frågor.Add("Hur öppnar man CMD (Kommandotolken) snabbt via Windows-knappen? ");
             rättSvar.Add(new List<string> { "windows + r, skriv cmd + enter" });
             alternativ.Add(new List<string> {
                 "windows + x → välj 'Command Prompt'",
@@ -103,7 +103,7 @@ namespace GymnasieArbete
             frågor.Add("Hur skapar man en ny fil i kommandotolken?");
             rättSvar.Add(new List<string> { "touch + filnamn" });
             alternativ.Add(new List<string> {
-                "touch + filnamnm",
+                "touch + filnamn",
                 "copy nul filnamn.txt",
                 "echo > filnamn.txt",
                 "kdir filnamn",

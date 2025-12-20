@@ -56,7 +56,7 @@ namespace GymnasieArbete
             frågaText[2] = "Vilken knapp trycker man för rätt radavstånd?";
             frågaText[3] = "Hur stannar man i samma rad i Visual Studio?";
             frågaText[4] = "Hur markerar man text/celler stegvis?";
-            frågaText[5] = "Hur öppnar man en ny fil/fönster?";
+            frågaText[5] = "Hur skapar man ett nytt fönster i webbläsaren?";
             frågaText[6] = "Hur flyttar du ett markerat kodblock \reller rad åt vänster (minskar indentering)?";
 
             totaltAntalFrågor = frågor.Count;
