@@ -54,7 +54,7 @@ namespace GymnasieArbete
             frågaText[0] = "Vilken tangentkombination använder du för att \rkommentera flera rader kod i Visual Studio?";
             frågaText[1] = "Vilken tangentkombination använder man för att \ravkommentera många rader kod i Visual Studio?";
             frågaText[2] = "Vilken knapp trycker man för rätt radavstånd?";
-            frågaText[3] = "Hur stannar man i samma rad i Visual Studio?";
+            frågaText[3] = "Hur skrollar jag med hjälp av tagentbordet i Visual Studio?";
             frågaText[4] = "Hur markerar man text/celler stegvis?";
             frågaText[5] = "Hur skapar man ett nytt fönster i webbläsaren?";
             frågaText[6] = "Hur flyttar du ett markerat kodblock \reller rad åt vänster (minskar indentering)?";
