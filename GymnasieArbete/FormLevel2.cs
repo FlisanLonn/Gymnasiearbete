@@ -12,14 +12,11 @@ namespace GymnasieArbete
         private Dictionary<int, string> frågaText;
         private int aktuellFråga;
 
-        private bool chordMode = false;
-        private string firstChord = "";
-
         private int totaltAntalFrågor;
-        private int ordinarieFrågaIndex = 0;   // Ordinarie runda
-        private int felrundaFrågaNummer = 0;   // Felrundor
-        private int totaltFelFrågor = 0;       // Antal frågor i felrundan
-        private bool ärFelRunda = false;       // Är vi i felrundan?
+        private int ordinarieFrågaIndex = 0;
+        private int felrundaFrågaNummer = 0;
+        private int totaltFelFrågor = 0;
+        private bool ärFelRunda = false;
 
         public FormLevel2()
         {
@@ -42,22 +39,23 @@ namespace GymnasieArbete
             frågaText = new Dictionary<int, string>();
 
             // Rätt svar
-            svar[0] = "ctrl+k+c";
-            svar[1] = "ctrl+k+u";
-            svar[2] = "tab";
-            svar[3] = "ctrl+up";
+            svar[0] = "ctrl+s";
+            svar[1] = "ctrl+p";
+            svar[2] = "ctrl+shift+n";
+            svar[3] = "f7";
             svar[4] = "shift+right";
             svar[5] = "ctrl+n";
-            svar[6] = "shift+tab";
+            svar[6] = "ctrl+l";
 
             // Frågetexter
-            frågaText[0] = "Vilken tangentkombination använder du för att \rkommentera flera rader kod i Visual Studio?";
-            frågaText[1] = "Vilken tangentkombination använder man för att \ravkommentera många rader kod i Visual Studio?";
-            frågaText[2] = "Vilken knapp trycker man för rätt radavstånd i din kod?";
-            frågaText[3] = "Hur skrollar jag med hjälp av tagentbordet i Visual Studio?";
+            frågaText[0] = "Universial shortcut för att spara i ett dataprogram?";
+            frågaText[1] = "Hur skriver jag ut med hjälp av shortcuts? (Google docs)";
+            frågaText[2] = "Hur öppnar jag en ny mapp med hjälp av shortcuts?";
+            frågaText[3] = "Vilken shortcut öppnar stavningskontrollen " +
+                           "\ri ett dokument (google docs)?";
             frågaText[4] = "Hur markerar man text/celler stegvis?";
-            frågaText[5] = "Hur skapar man ett nytt fönster i webbläsaren?";
-            frågaText[6] = "Hur flyttar du ett markerat kodblock \reller rad åt vänster (minskar indentering)?";
+            frågaText[5] = "Hur skapar man en ny flik i webbläsaren?";
+            frågaText[6] = "Hur markera jag adressfältet med hjälp av shortcuts? (i en webbläsare)";
 
             totaltAntalFrågor = frågor.Count;
         }
@@ -68,7 +66,6 @@ namespace GymnasieArbete
             {
                 if (felaktigaFrågor.Count > 0)
                 {
-                    // Starta felrundan
                     frågor = new List<int>(felaktigaFrågor);
                     felaktigaFrågor.Clear();
                     aktuellFråga = 0;
@@ -82,7 +79,6 @@ namespace GymnasieArbete
                 }
                 else
                 {
-                    // Alla frågor är korrekt besvarade
                     GameState.Level2Klar = true;
                     MessageBox.Show("Alla frågor rätt! Du kan gå vidare till nästa nivå!");
                     Levels levels = new Levels();
@@ -95,10 +91,7 @@ namespace GymnasieArbete
             aktuellFråga = frågor[0];
             lblFråga.Text = frågaText[aktuellFråga];
             tbxSvar.Clear();
-            chordMode = false;
-            firstChord = "";
 
-            // Visa frågenummer
             if (ärFelRunda)
             {
                 lblFrågeNummer.Text = $"Felrunda: Fråga {felrundaFrågaNummer + 1} av {totaltFelFrågor}";
@@ -111,61 +104,24 @@ namespace GymnasieArbete
 
         private void FormLevel2_KeyDown(object sender, KeyEventArgs e)
         {
-            // Ignorera Alt+F4 / Ctrl+F4
-            if ((e.Alt && e.KeyCode == Keys.F4) || (e.Control && e.KeyCode == Keys.F4))
-                return;
-
             if (frågor.Count == 0) return;
 
-            // Hantera chord-mode (ctrl+k)
-            if (e.Control && e.KeyCode == Keys.K)
-            {
-                chordMode = true;
-                firstChord = "ctrl+k";
-                tbxSvar.Text = firstChord + "+...";
-                return;
-            }
 
-            if (chordMode)
-            {
-                string second = e.KeyCode.ToString().ToLower();
-                tbxSvar.Text = firstChord + "+" + second;
-                chordMode = false;
-                return;
-            }
-
-            // Ignorera modifieringstangenter
-            if (e.KeyCode == Keys.ControlKey || e.KeyCode == Keys.ShiftKey || e.KeyCode == Keys.Menu)
-                return;
 
             // Bygg tangentkombination
             string kombination = "";
             if (e.Control) kombination += "ctrl+";
             if (e.Alt) kombination += "alt+";
             if (e.Shift) kombination += "shift+";
-            kombination += e.KeyCode.ToString().ToLower();
-            tbxSvar.Text = kombination;
-        }
 
-        protected override bool ProcessCmdKey(ref Message msg, Keys keyData)
-        {
-            // Kolla om Tab trycks med Shift
-            if ((keyData & Keys.KeyCode) == Keys.Tab)
+            if (e.KeyCode != Keys.ControlKey && e.KeyCode != Keys.ShiftKey && e.KeyCode != Keys.Menu)
             {
-                if ((keyData & Keys.Shift) == Keys.Shift)
-                {
-                    tbxSvar.Text = "shift+tab";
-                }
-                else
-                {
-                    tbxSvar.Text = "tab";
-                }
-                return true; // Stoppar vidare hantering
+                kombination += e.KeyCode.ToString().ToLower();
+                tbxSvar.Text = kombination;
             }
-
-            return base.ProcessCmdKey(ref msg, keyData);
         }
 
+     
         private void btnNästa_Click_1(object sender, EventArgs e)
         {
             if (frågor.Count == 0) return;
@@ -186,7 +142,6 @@ namespace GymnasieArbete
 
             UppdateraScore();
 
-            // Uppdatera frågenummer
             if (ärFelRunda)
                 felrundaFrågaNummer++;
             else
@@ -201,7 +156,7 @@ namespace GymnasieArbete
             lblScore.Text = "Poäng: " + GameState.Score;
         }
 
-        // Eventhandlers som är tomma
+        // Tomma eventhandlers
         private void tbxSvar_TextChanged(object sender, EventArgs e) { }
         private void lblFråga_Click(object sender, EventArgs e) { }
         private void FormLevel2_Load(object sender, EventArgs e) { }

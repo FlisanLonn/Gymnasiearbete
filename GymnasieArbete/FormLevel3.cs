@@ -43,7 +43,7 @@ namespace GymnasieArbete
             svar[2] = "ctrl+add";
             svar[3] = "home";
             svar[4] = "ctrl+n";
-            svar[5] = "ctrl+k+c";
+            svar[5] = "ctrl+d";
 
             frågaText[0] = "Vilken tangent trycker du på i en webbläsare för att " +
                            "\röppna utvecklarverktygen?";
@@ -53,9 +53,8 @@ namespace GymnasieArbete
                             "\rin eller ut (förstora/förminska) i webbläsaren eller i ett dokument?";
             frågaText[3] = "Vilken tangent trycker man på för att flytta markören " +
                             "\rtill början av en rad?";
-            frågaText[4] = "Hur skapar man ett nytt fönster i webbläsaren?";
-            frågaText[5] = "Vilken tangentkombination använder du för att kommentera " +
-                            "\rflera rader kod i Visual Studio?";
+            frågaText[4] = "Hur skapar man en ny flik i webbläsaren?";
+            frågaText[5] = "Hur bokmärker du en hemsida?";
 
             totaltAntalFrågor = frågor.Count;
 

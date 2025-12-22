@@ -103,7 +103,7 @@
             // 
             this.lblFråga1.AutoSize = true;
             this.lblFråga1.Font = new System.Drawing.Font("Microsoft Sans Serif", 22.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblFråga1.Location = new System.Drawing.Point(454, 182);
+            this.lblFråga1.Location = new System.Drawing.Point(433, 185);
             this.lblFråga1.Name = "lblFråga1";
             this.lblFråga1.Size = new System.Drawing.Size(858, 42);
             this.lblFråga1.TabIndex = 12;
@@ -200,6 +200,7 @@
             this.Controls.Add(this.btnL5_2);
             this.Controls.Add(this.btnL5_1);
             this.Name = "FormLevel5";
+            this.Load += new System.EventHandler(this.FormLevel5_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 

@@ -54,9 +54,10 @@ namespace GymnasieArbete
             frågaText[2] = "Hur klipper jag ut något med hjälp av shortcuts?";
             frågaText[3] = "Hur öppnar man en sökruta för att hitta ett specifikt ord eller en fras?";
             frågaText[4] = "Vad trycker man på om man vill ångra mitt föregående steg?";
-            frågaText[5] = "Hur skapar man ett nytt fönster i webbläsaren?";
+            frågaText[5] = "Hur skapar man en ny flik i webbläsaren?";
             frågaText[6] = "Hur markerar man allt innehåll i dokumentet, fönstret eller mappen?";
-            frågaText[7] = "Hur markerar man text eller celler, tecken för tecken, rad för rad eller ord för ord?";
+            frågaText[7] = "Hur markerar man text eller celler, tecken för tecken, " +
+                           "\rrad för rad eller ord för ord, förlänga markering?";
 
             totaltAntalFrågor = frågor.Count;
 

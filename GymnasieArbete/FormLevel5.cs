@@ -80,7 +80,7 @@ namespace GymnasieArbete
                 "ctrl + prtsc"
             });
 
-            frågor.Add("Hur öppnar man CMD (Kommandotolken) snabbt via Windows-knappen? ");
+            frågor.Add("Hur öppnar man kommandotoken med shortcuts?");
             rättSvar.Add(new List<string> { "windows + r, skriv cmd + enter" });
             alternativ.Add(new List<string> {
                 "windows + x → välj 'Command Prompt'",
@@ -90,25 +90,13 @@ namespace GymnasieArbete
                 "ctrl + r"
             });
 
-            frågor.Add("Hur byter man namn på en fil i kommandotolken?");
-            rättSvar.Add(new List<string> { "ren gammalfilnamn nyfilnamn" });
-            alternativ.Add(new List<string> {
-                "mv gammalfilnamn nyfilnamn",
-                "ren gammalfilnamn nyfilnamn",
-                "rename-fil gammalfilnamn nyfilnamn",
-                "ctrl + r",
-                "touch nyfilnamn"
-            });
+            frågor.Add("Vilket program/verkyg kan användas för att tvinga ett program att stängas av?");
+            rättSvar.Add(new List<string> { "aktivitetshanteraren" });
+            alternativ.Add(new List<string> { "spotify", "steam", "utforskan", "aktivitetshanteraren", "alt+f4" });
 
-            frågor.Add("Hur skapar man en ny fil i kommandotolken?");
-            rättSvar.Add(new List<string> { "touch + filnamn" });
-            alternativ.Add(new List<string> {
-                "touch + filnamn",
-                "copy nul filnamn.txt",
-                "echo > filnamn.txt",
-                "kdir filnamn",
-                "ren filnamn nyttnamn"
-            });
+            frågor.Add("Hur öppnar du Inställningar snabbt");
+            rättSvar.Add(new List<string> { "win+i" });
+            alternativ.Add(new List<string> { "shift+3", "f5", "ctrl+minustecken", "win+r", "win+i" });
 
             totaltAntalFrågor = frågor.Count;
         }
@@ -325,5 +313,10 @@ namespace GymnasieArbete
 
         private void btnL5_5_Click(object sender, EventArgs e) { }
         private void lblFråga1_Click(object sender, EventArgs e) { }
+
+        private void FormLevel5_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

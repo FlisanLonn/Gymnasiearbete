@@ -89,7 +89,7 @@
             // 
             this.lblFråga.AutoSize = true;
             this.lblFråga.Font = new System.Drawing.Font("Microsoft Sans Serif", 22.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblFråga.Location = new System.Drawing.Point(247, 270);
+            this.lblFråga.Location = new System.Drawing.Point(314, 223);
             this.lblFråga.Name = "lblFråga";
             this.lblFråga.Size = new System.Drawing.Size(1654, 42);
             this.lblFråga.TabIndex = 5;

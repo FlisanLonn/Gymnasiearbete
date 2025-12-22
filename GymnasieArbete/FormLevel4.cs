@@ -44,37 +44,37 @@ namespace GymnasieArbete
             felaktigaFrågor = new List<int>();
 
             // Frågor och svar
-            frågor.Add("Vilket kommando listar alla filer och mappar i den aktuella katalogen? (Du är i kommandotolken)");
-            rättSvar.Add("dir");
-            alternativ.Add(new List<string> { "dir", "ls", "cd", "mkdir", "md" });
+            frågor.Add("Vilket program/verkyg kan användas för att tvinga ett program att stängas av?");
+            rättSvar.Add("aktivitetshanteraren");
+            alternativ.Add(new List<string> { "Spotify", "Steam", "Utforskan", "Aktivitetshanteraren", "alt+f4" });
 
-            frågor.Add("Vilket kommando används för att gå in i en mapp/katalog? (Du är i kommandotolken)");
-            rättSvar.Add("cd + fil");
-            alternativ.Add(new List<string> { "cd..", "go", "open folder", "cd + fil", "dir" });
+            frågor.Add("Hur öppnar man kommandotolken?");
+            rättSvar.Add("win+r, skriv cmd, enter");
+            alternativ.Add(new List<string> { "win+r, skriv cmd, enter", "tryck på spacebar fem gånger", "f4", "ctrl+alt+del", "alt+ctrl+win" });
 
-            frågor.Add("Vilket kommando skapar en ny tom fil? (Du är i kommandotolken)");
-            rättSvar.Add("touch + filnamn");
-            alternativ.Add(new List<string> { "newfile", "touch + filnamn", "makefile", "cls", "mkdir" });
+            frågor.Add("Hur öppnar du emoji-panelen?");
+            rättSvar.Add("Win+. (punkt) eller Win+; (semikolon)");
+            alternativ.Add(new List<string> { "f7", "Win+. (punkt) eller Win+; (semikolon)", "f3", "alt+f4", "ctrl+c" });
 
-            frågor.Add("Vilket kommando går upp en nivå i katalogstrukturen? (Du är i kommandotolken)");
-            rättSvar.Add("cd..");
-            alternativ.Add(new List<string> { "return", "cd /up", "exit", "back", "cd.." });
+            frågor.Add("Hur öppnar man aktivitetshanteraren?");
+            rättSvar.Add("ctrl+shift+esc");
+            alternativ.Add(new List<string> { "shift+tab", "tab", "ctrl+shift+esc", "ctrl+pilupp", "ctrl+pilhöger" });
 
-            frågor.Add("Vilket kommando skapar en ny mapp? (Du är i kommandotolken)");
-            rättSvar.Add("mkdir");
-            alternativ.Add(new List<string> { "createmap", "newfolder", "mkdir", "dir", "md" });
+            frågor.Add("Hur öppnar du Inställningar snabbt");
+            rättSvar.Add("win+i");
+            alternativ.Add(new List<string> { "shift+3", "f5", "ctrl+minustecken", "win+r", "win+i" });
 
-            frågor.Add("Vilket kommando rensar terminalens text? (Du är i kommandotolken)");
-            rättSvar.Add("cls");
-            alternativ.Add(new List<string> { "cls", "clearterminal", "wipe", "reset", "clear" });
+            frågor.Add("Hur byter man mellan öppna fönster med shortcuts?");
+            rättSvar.Add("alt+tab");
+            alternativ.Add(new List<string> { "ctrl+/", "home", "tab", "alt+f4", "alt+tab" });
 
-            frågor.Add("Vilket kommando används för att söka efter text i filer? (Du är i kommandotolken)");
-            rättSvar.Add("find");
-            alternativ.Add(new List<string> { "grep", "search", "find", "locate", "dir /s" });
+            frågor.Add("Vilken genväg låser datorn snabbt?");
+            rättSvar.Add("win+l");
+            alternativ.Add(new List<string> { "ctrl+alt+del", "win+d", "win+l", "alt+f4", "ctrl+l" });
 
-            frågor.Add("Vilket kommando byter namn på en fil? (Du är i kommandotolken)");
-            rättSvar.Add("ren gammalfilnamn nyfilnamn");
-            alternativ.Add(new List<string> { "setname", "renamefile", "mv", "newname", "ren gammalfilnamn nyfilnamn" });
+            frågor.Add("Vilken genväg öppnar Utforskaren?");
+            rättSvar.Add("win+e");
+            alternativ.Add(new List<string> { "win+f", "ctrl+e", "win+e", "alt+e", "ctrl+shift+e" });
 
             totaltAntalFrågor = frågor.Count;
         }

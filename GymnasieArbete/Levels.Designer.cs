@@ -176,7 +176,7 @@
             this.Controls.Add(this.btnLevel1);
             this.Name = "Levels";
             this.Text = "Levels";
-            this.Load += new System.EventHandler(this.Levels_Load_1);
+            this.Load += new System.EventHandler(this.Levels_Load);
             this.ResumeLayout(false);
 
         }
