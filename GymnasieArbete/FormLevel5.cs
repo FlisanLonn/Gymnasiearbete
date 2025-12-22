@@ -50,7 +50,7 @@ namespace GymnasieArbete
             felaktigaFrågor = new List<int>();
 
             // Frågor och svar
-            frågor.Add("Hur tar du reda på vilken Windows-version du har?");
+            frågor.Add("Hur tar man reda på vilken Windows-version du har?");
             rättSvar.Add(new List<string> { "windows+r, skriv “winver” + enter", "settings → system → about" });
             alternativ.Add(new List<string> {
                 "settings → system → about",
@@ -70,7 +70,7 @@ namespace GymnasieArbete
                 "windows+r, skriv “winver” + enter"
             });
 
-            frågor.Add("Vilken tangentkombination kan du använda för att ta en skärmdump?");
+            frågor.Add("Vilken tangentkombination kan man använda för att ta en skärmdump?");
             rättSvar.Add(new List<string> { "windows + shift + s", "prtsc" });
             alternativ.Add(new List<string> {
                 "alt + f4",
@@ -94,7 +94,7 @@ namespace GymnasieArbete
             rättSvar.Add(new List<string> { "aktivitetshanteraren" });
             alternativ.Add(new List<string> { "spotify", "steam", "utforskan", "aktivitetshanteraren", "alt+f4" });
 
-            frågor.Add("Hur öppnar du Inställningar snabbt");
+            frågor.Add("Hur öppnar man Inställningar snabbt");
             rättSvar.Add(new List<string> { "win+i" });
             alternativ.Add(new List<string> { "shift+3", "f5", "ctrl+minustecken", "win+r", "win+i" });
 

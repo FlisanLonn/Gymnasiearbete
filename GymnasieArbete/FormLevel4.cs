@@ -52,7 +52,7 @@ namespace GymnasieArbete
             rättSvar.Add("win+r, skriv cmd, enter");
             alternativ.Add(new List<string> { "win+r, skriv cmd, enter", "tryck på spacebar fem gånger", "f4", "ctrl+alt+del", "alt+ctrl+win" });
 
-            frågor.Add("Hur öppnar du emoji-panelen?");
+            frågor.Add("Hur öppnar man emoji-panelen?");
             rättSvar.Add("Win+. (punkt) eller Win+; (semikolon)");
             alternativ.Add(new List<string> { "f7", "Win+. (punkt) eller Win+; (semikolon)", "f3", "alt+f4", "ctrl+c" });
 
@@ -60,7 +60,7 @@ namespace GymnasieArbete
             rättSvar.Add("ctrl+shift+esc");
             alternativ.Add(new List<string> { "shift+tab", "tab", "ctrl+shift+esc", "ctrl+pilupp", "ctrl+pilhöger" });
 
-            frågor.Add("Hur öppnar du Inställningar snabbt");
+            frågor.Add("Hur öppnar man Inställningar snabbt");
             rättSvar.Add("win+i");
             alternativ.Add(new List<string> { "shift+3", "f5", "ctrl+minustecken", "win+r", "win+i" });
 

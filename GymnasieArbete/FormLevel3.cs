@@ -45,16 +45,16 @@ namespace GymnasieArbete
             svar[4] = "ctrl+n";
             svar[5] = "ctrl+d";
 
-            frågaText[0] = "Vilken tangent trycker du på i en webbläsare för att " +
+            frågaText[0] = "Vilken tangent trycker man på i en webbläsare för att " +
                            "\röppna utvecklarverktygen?";
-            frågaText[1] = "Vilken tangent eller tangentkombination kan du använda " +
+            frågaText[1] = "Vilken tangent eller tangentkombination kan man använda " +
                             "\rför att uppdatera en webbsida?";
-            frågaText[2] = "Vilken tangentkombination använder du för att ändra zooma " +
+            frågaText[2] = "Vilken tangentkombination använder man för att ändra zooma " +
                             "\rin eller ut (förstora/förminska) i webbläsaren eller i ett dokument?";
             frågaText[3] = "Vilken tangent trycker man på för att flytta markören " +
                             "\rtill början av en rad?";
             frågaText[4] = "Hur skapar man en ny flik i webbläsaren?";
-            frågaText[5] = "Hur bokmärker du en hemsida?";
+            frågaText[5] = "Hur bokmärker man en hemsida?";
 
             totaltAntalFrågor = frågor.Count;
 

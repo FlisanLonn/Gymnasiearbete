@@ -49,13 +49,13 @@ namespace GymnasieArbete
 
             // Frågetexter
             frågaText[0] = "Universial shortcut för att spara i ett dataprogram?";
-            frågaText[1] = "Hur skriver jag ut med hjälp av shortcuts? (Google docs)";
-            frågaText[2] = "Hur öppnar jag en ny mapp med hjälp av shortcuts?";
+            frågaText[1] = "Hur skriver man ut med hjälp av shortcuts? (Google docs)";
+            frågaText[2] = "Hur skapar man en ny mapp med hjälp av shortcuts?";
             frågaText[3] = "Vilken shortcut öppnar stavningskontrollen " +
                            "\ri ett dokument (google docs)?";
             frågaText[4] = "Hur markerar man text/celler stegvis?";
             frågaText[5] = "Hur skapar man en ny flik i webbläsaren?";
-            frågaText[6] = "Hur markera jag adressfältet med hjälp av shortcuts? (i en webbläsare)";
+            frågaText[6] = "Hur markera man adressfältet med hjälp av shortcuts? (i en webbläsare)";
 
             totaltAntalFrågor = frågor.Count;
         }

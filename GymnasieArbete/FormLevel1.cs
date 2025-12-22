@@ -49,9 +49,9 @@ namespace GymnasieArbete
             svar[7] = "shift+right";
 
             // Frågetexter
-            frågaText[0] = "Hur kopierar jag något med hjälp av shortcuts?";
-            frågaText[1] = "Hur klistrar jag in något med hjälp av shortcuts?";
-            frågaText[2] = "Hur klipper jag ut något med hjälp av shortcuts?";
+            frågaText[0] = "Hur kopierar man något med hjälp av shortcuts?";
+            frågaText[1] = "Hur klistrar man in något med hjälp av shortcuts?";
+            frågaText[2] = "Hur klipper man ut något med hjälp av shortcuts?";
             frågaText[3] = "Hur öppnar man en sökruta för att hitta ett specifikt ord eller en fras?";
             frågaText[4] = "Vad trycker man på om man vill ångra mitt föregående steg?";
             frågaText[5] = "Hur skapar man en ny flik i webbläsaren?";
